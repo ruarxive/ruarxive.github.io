@@ -3,7 +3,7 @@ title: WAIL
 sidebar_label: WAIL
 description: "WAIL — настольная оболочка «в один клик» вокруг Heritrix и OpenWayback. Для новой установки базы знаний рекомендует Browsertrix и pywb по отдельности."
 last_update:
-  date: 2026-10-14
+  date: 2026-11-19
 keywords: [wail, heritrix, openwayback, gui]
 ---
 
@@ -21,6 +21,12 @@ keywords: [wail, heritrix, openwayback, gui]
 - Уже есть коллекция, снятая через WAIL, и надо понять, какими программами она собрана.
 
 Для нового архива эта база рекомендует ставить [Browsertrix](/kb/instruments/tools/browsertrix) и [pywb](/kb/instruments/replay/pywb) отдельно. OpenWayback не развивается; Heritrix по-прежнему описан на своей странице, но без оболочки WAIL.
+
+## Когда не использовать
+
+- Новый обход сайта с JavaScript: оболочка не заменяет Browsertrix.
+- Нужен актуальный плеер: внутри основного WAIL — OpenWayback, он не развивается.
+- Коллекцию надо отдать другим людям файлом WACZ: WAIL этого контура не задаёт.
 
 ## Связанные материалы
 

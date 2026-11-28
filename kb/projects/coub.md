@@ -3,7 +3,7 @@ sidebar_position: 4
 title: Coub
 description: "Кампания Ruarxive по Coub, март 2022 года: что сказано в канале про ролики Hot и какие метаданные API лежат в репозитории coub-archival-campaign."
 last_update:
-  date: 2026-10-14
+  date: 2026-11-19
 ---
 
 # Coub
@@ -53,10 +53,10 @@ Coub (coub.com) — сервис коротких зацикленных вид�
 | Набор | URL в конфигурации | Ключ записей |
 |---|---|---|
 | Hot | `https://coub.com/api/v2/timeline/subscriptions/half` | `coubs` |
-| Категория | `https://coub.com//api/v2/timeline/community/КОД/fresh` | `coubs` |
+| Категория | `https://coub.com/api/v2/timeline/community/<id>/fresh` (в cfg кампании после домена были две `/`, `<id>` — код категории) | `coubs` |
 | Featured | `https://coub.com/api/v2/stories/featured` | `stories` |
 
-В канале и в имени каталога первая выгрузка называется Hot. Запрос в конфигурации идёт на `timeline/subscriptions/half`. В адресе категории в файле конфигурации после домена стоят две косые черты, как в шаблоне `communities/prepare.py`. В `params.json` категорий задано `"order_by": "likes_count"`.
+В канале и в имени каталога первая выгрузка называется Hot. Запрос в конфигурации идёт на `timeline/subscriptions/half`. В файле конфигурации кампании в URL категории после домена стояли две косые черты (как в шаблоне `communities/prepare.py`); корректный путь API — с одной `/`. В `params.json` категорий задано `"order_by": "likes_count"`.
 
 Пост #20 говорит, что в репозитории «по 5000 роликов по всем категориям». В файлах ни одна категория не содержит 5 000 записей. У 19 категорий от 4 891 до 4 987 записей. У Food & Kitchen — 2 743, у Fashion & Beauty — 2 710. Пост #18 формулировал тот же предел как «до 5000 роликов в категории».
 

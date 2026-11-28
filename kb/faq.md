@@ -3,7 +3,7 @@ title: Часто задаваемые вопросы (FAQ)
 description: "Ответы на частые вопросы о проекте Ruarxive, архивах, инструментах архивации, правовых вопросах и волонтёрстве."
 sidebar_position: 2
 last_update:
-  date: 2026-10-29
+  date: 2026-11-19
 ---
 
 # Часто задаваемые вопросы (FAQ)
@@ -39,8 +39,11 @@ HTTP-запросами, ответами и метаданными. **WACZ** �
 [Глоссарий](/kb/glossary), [Открытие WARC](/kb/users/open-warc).
 
 ### Где посмотреть, какие сайты уже сохранены?
-В [Таблице сохранённых проектов](/kb/preserved-projects-table) на AirTable и в файле
-[allarchives.csv](https://cdn.ruarxive.org/public/allarchives.csv).
+Сначала [поиск на главной](/#search). Дальше — каталог
+[ruarxive-db](https://github.com/ruarxive/ruarxive-db), реестр
+[allarchives.csv](https://cdn.ruarxive.org/public/allarchives.csv) и
+[страница сохранённых проектов](/kb/preserved-projects-table) (там же — историческая
+таблица AirTable за 2021–2022 годы).
 
 ### Можно ли использовать ваши архивы в коммерческих целях?
 Тексты базы знаний публикуются под лицензией CC BY 4.0. Права на сами архивированные

@@ -3,7 +3,7 @@ title: ydiskarc
 sidebar_label: ydiskarc (Yandex.Disk)
 description: "Резервное копирование публичных файлов и папок Яндекс.Диска через открытое API: синхронизация с сохранением структуры каталогов и метаданных или выгрузка папки одним ZIP."
 last_update:
-  date: 2026-10-12
+  date: 2026-11-19
 ---
 
 # ydiskarc (Yandex.Disk)
@@ -56,18 +56,20 @@ ydiskarc [команда] URL [опции]
 
 ## Примеры
 
+URL ниже — **учебные шаблоны**: подставьте публичную ссылку на папку или файл Яндекс.Диска. Конкретные адреса из примеров могут быть недоступны.
+
 ```bash
 # Синхронизировать публичную папку с сохранением структуры
-ydiskarc sync https://disk.yandex.ru/d/VVNMYpZtWtST9Q -o mos9maystyle
+ydiskarc sync 'https://disk.yandex.ru/d/<id_папки>' -o my-folder
 
 # Повторный запуск: докачать только новые файлы
-ydiskarc sync https://disk.yandex.ru/d/VVNMYpZtWtST9Q -o mos9maystyle --update
+ydiskarc sync 'https://disk.yandex.ru/d/<id_папки>' -o my-folder --update
 
 # Только метаданные (перечень файлов, размеры, даты)
-ydiskarc sync https://disk.yandex.ru/d/VVNMYpZtWtST9Q -o mos9maystyle --nofiles
+ydiskarc sync 'https://disk.yandex.ru/d/<id_папки>' -o my-folder --nofiles
 
 # Скачать одиночный файл вместе с метаданными
-ydiskarc full https://disk.yandex.ru/i/t_pNaarK8UJ-bQ -o files -m
+ydiskarc full 'https://disk.yandex.ru/i/<id_файла>' -o files -m
 ```
 
 ## Формат результата

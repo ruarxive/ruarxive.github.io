@@ -3,7 +3,7 @@ sidebar_position: 2
 title: История проекта Ruarxive
 description: "Хронология Национального цифрового архива (Ruarxive) — от архивации госсайтов в начале 2010-х до перезапуска проекта в 2022 году и событий 2026 года, по публикациям в Telegram."
 last_update:
-  date: 2026-10-14
+  date: 2026-11-19
 ---
 
 # История проекта Ruarxive
@@ -122,7 +122,8 @@ last_update:
 
 - **20.01.2026** — подборка каталогов ресурсов ([#177](https://t.me/ruarxive/177)): Awesome Digital Preservation от Ruarxive и от сообщества Digipres, Awesome Web Archiving (IIPC), ArchiveTeam Wiki и база знаний Ruarxive. См. [Каталоги «Awesome…»](/kb/similar/awesome-catalogs).
 - **02.04.2026** — на фоне блокировок Telegram в России канал @ruarxive продолжает работу; клонов в VK или MAX не будет. Архивы сайтов заблокированных в РФ организаций и проектов сохраняются, их удаление не планируется, копии есть в Internet Archive ([#182](https://t.me/ruarxive/182)).
-- **08.08.2026** — вышла версия metawarc 2.0 с возможностью проигрывать веб-архивы через pywb ([#190](https://t.me/ruarxive/190)). По CHANGELOG репозитория, в 2.0 также есть REST API и MCP-сервер ([metawarc-mcp](/kb/instruments/ruarxive-tools/metawarc-mcp)).
+- **08.08.2026** — вышла версия metawarc 2.0 ([#190](https://t.me/ruarxive/190)): встроенный просмотр (FastAPI) и экспорт CDXJ для pywb, плюс REST API и MCP-сервер. См. [metawarc](/kb/instruments/ruarxive-tools/metawarc).
+- **12.10.2026** — на главной появились поиск по доменам хранилища и блок «Архив в цифрах»; заявки на архивацию принимаются через GitHub Issues.
 - **26.09.2026** — опрос в канале о том, чего не хватает в базе знаний ([#192](https://t.me/ruarxive/192)).
 - **Октябрь 2026** — ревизия базы знаний. Из раздела [«Благодарности»](/kb/gratitudes) убрано упоминание Transparency International: в 2022 году «коллеги из Трансперенси» помогли собрать список Instagram-аккаунтов ([#27](https://t.me/ruarxive/27)), а в марте 2023 года Transparency International признана в РФ нежелательной организацией.
 

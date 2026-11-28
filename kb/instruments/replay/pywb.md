@@ -3,7 +3,7 @@ title: pywb — Python Wayback Machine
 sidebar_label: pywb (Python Wayback)
 description: "pywb — серверная система воспроизведения веб-архивов на Python от Webrecorder. Установка, коллекции WARC/WACZ, config.yaml, CDX API, Memento, развёртывание за nginx."
 last_update:
-  date: 2026-10-12
+  date: 2026-11-19
 keywords: [pywb, wayback, replay, warc, wacz, cdxj, api, memento]
 ---
 
@@ -151,7 +151,7 @@ http://localhost:8080/my-coll/https://example.com/
 | `wb-manager reindex <coll>` | пересобрать индекс всей коллекции |
 | `wb-manager list` | список коллекций |
 | `wb-manager cdx-convert <path>` | перевести старые CDX-индексы в CDXJ |
-| `wb-manager -d <dir> …` | работать с другим корневым каталогом |
+| `cd <dir> && wb-manager …` | другой корневой каталог: флага `-d` нет, корень — текущий каталог |
 | `wayback -p PORT -b ADDR` | порт и адрес (по умолчанию 8080 и 0.0.0.0) |
 | `wayback -a --auto-interval 30` | автоиндексация каждые 30 секунд |
 | `wayback --proxy <coll>` | доступ к коллекции в режиме HTTP/S-прокси |
