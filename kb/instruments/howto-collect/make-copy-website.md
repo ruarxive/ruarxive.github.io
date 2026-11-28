@@ -144,6 +144,22 @@ wget -r -l inf --page-requisites --no-parent \
 
 ---
 
+## Копия сайта из Wayback Machine
+
+Если сайт уже не работает или недоступен из вашей сети, но его копия сохранилась в Internet Archive Wayback Machine, снимать его заново не нужно — копию можно развернуть в обычные файлы. Для этого есть [WebArchive Downloader Rust](/kb/instruments/tools/webarchive-downloader-rust): CLI на Rust, который читает CDX-индекс, выбирает снимок для каждого URL, скачивает его и переписывает ссылки в HTML и CSS на локальные относительные пути.
+
+```bash
+# развернуть копию домена в папку public/
+webarchive-downloader-rust another.by --output public
+
+# посмотреть, что сохранилось, ничего не скачивая
+webarchive-downloader-rust another.by --list
+```
+
+Отличие от [Wget](/kb/instruments/tools/wget) и [HTTrack](/kb/instruments/tools/httrack) — источник: не живой сайт, а архив. Отличие от [Wayback Machine API](/kb/instruments/tools/wayback-api) — результат: не ответы API, а готовое зеркало, которое открывается в браузере. WARC при этом не создаётся: на выходе набор файлов.
+
+---
+
 ## Дальнейшие шаги
 
 После успешной архивации сайта:
@@ -158,6 +174,7 @@ wget -r -l inf --page-requisites --no-parent \
 ## Связанные материалы
 
 - [Быстрый старт: архивация за 5 минут](/kb/guides/quick-start-5min) — для начинающих
+- [WebArchive Downloader Rust](/kb/instruments/tools/webarchive-downloader-rust) — развернуть копию сайта из Wayback Machine в файлы
 - [Archive.ph: полное руководство](/kb/instruments/tools/archive-ph) — архивация отдельных страниц
 - [Экстренная архивация](/kb/guides/emergency-archiving) — когда счёт идёт на часы
 - [Использование утилиты wget](/kb/guides/wget) — подробно о командной строке

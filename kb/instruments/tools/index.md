@@ -38,6 +38,7 @@ last_update:
 | **Скрипт или API-выгрузка** | [curl](/kb/instruments/tools/curl) | Базовый HTTP-клиент для скриптов |
 | **Сохранить страницу в Wayback Machine** | [SavePageNow / Wayback API](/kb/instruments/tools/wayback-api), [waybackpy](/kb/instruments/tools/waybackpy) | Снимок делает сам Internet Archive |
 | **Выложить свои WARC/WACZ на archive.org** (как item, не в Wayback) | [Internet Archive CLI](/kb/instruments/tools/internet-archive-cli) | Официальный инструмент загрузки в items |
+| **Готовая копия сайта из Wayback Machine** (на диск, с рабочими локальными ссылками) | [WebArchive Downloader Rust](/kb/instruments/tools/webarchive-downloader-rust) | CLI на Rust: разворачивает архивную копию в файлы, чинит ссылки и проверяет полноту |
 | **Вики на MediaWiki** | [WikiTeam (wikiteam3)](/kb/instruments/tools/wikiteam) | XML-дамп с историей правок и изображениями |
 
 ### 2. Нужна поддержка JavaScript?
@@ -55,7 +56,7 @@ last_update:
 | **WARC / WACZ** (стандарт архивирования) | Heritrix, Wget, Wpull, grab-site, Browsertrix, Brozzler, Warcprox, ArchiveBox (через wget) |
 | **ZIM** (офлайн-чтение через Kiwix) | [warc2zim и zimit](/kb/instruments/tools/warc2zim) |
 | **HTML-файл со встроенными ресурсами** | [SingleFile](/kb/instruments/tools/singlefile), [monolith](/kb/instruments/tools/monolith), [Obelisk](/kb/instruments/tools/obelisk) |
-| **Зеркало или коллекция на диске** (для офлайн-просмотра) | HTTrack, ArchiveBox, WebScrapBook (Folder, HTZ, MAFF) |
+| **Зеркало или коллекция на диске** (для офлайн-просмотра) | HTTrack, ArchiveBox, WebScrapBook (Folder, HTZ, MAFF), [WebArchive Downloader Rust](/kb/instruments/tools/webarchive-downloader-rust) (копия из Wayback Machine) |
 | **Моментальный веб-снимок с постоянной ссылкой** | Wayback Machine (SavePageNow), Perma.cc; Archive.ph — только дополнительно |
 | **Видеофайл** (MP4, MKV, WEBM) | [yt-dlp](/kb/instruments/tools/yt-dlp) |
 | **Изображения с метаданными** | [gallery-dl](/kb/instruments/tools/gallery-dl) |
@@ -122,6 +123,7 @@ last_update:
 - **[Internet Archive CLI (ia)](/kb/instruments/tools/internet-archive-cli)** — официальный инструмент для загрузки, скачивания и управления items на archive.org (не Wayback Machine).
 - **[Wayback Machine API](/kb/instruments/tools/wayback-api)** — SavePageNow 2, CDX, Availability, Memento.
 - **[waybackpy](/kb/instruments/tools/waybackpy)** — Python-обёртка и CLI для API Wayback Machine.
+- **[WebArchive Downloader Rust](/kb/instruments/tools/webarchive-downloader-rust)** — скачивает копию сайта из Wayback Machine на диск и переписывает ссылки на локальные пути.
 - **[PastPage](/kb/instruments/tools/pastpage)** — расширение браузера для поиска исчезнувших страниц сразу в нескольких веб-архивах.
 
 ### 💬 Специализированные загрузчики
@@ -160,6 +162,7 @@ last_update:
 | **Shine** | — | индекс WARC | ❌ | ✅ | В архиве с 2020 |
 | **Web Curator Tool** | ❌ | ✅ (Heritrix) | ⚠️ | ✅ | Активен |
 | **Internet Archive CLI (ia)** | — | загрузка файлов в items | ❌ | ❌ | Активен |
+| **WebArchive Downloader Rust** | ❌ | ❌ (зеркало файлов) | ❌ | ❌ | Активен (v0.4.6, 11.2026) |
 | **tdl** | — | ❌ (Telegram) | ❌ | ❌ | Активен |
 | **yt-dlp** | — | ❌ (видео) | ❌ | ❌ | Активен |
 | **gallery-dl** | — | ❌ (изображения) | ❌ | ❌ | Активен |

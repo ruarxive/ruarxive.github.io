@@ -212,6 +212,7 @@ const sidebars = {
                 'instruments/tools/internet-archive-cli',
                 'instruments/tools/wayback-api',
                 'instruments/tools/waybackpy',
+                'instruments/tools/webarchive-downloader-rust',
                 'instruments/tools/auto-archiver',
                 'instruments/tools/pastpage',
                 'instruments/tools/hyphe',

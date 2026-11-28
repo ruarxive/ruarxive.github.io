@@ -94,6 +94,18 @@
 - **Сайдбар «Инструменты Ruarxive» → «Сбор данных»**: добавлены ссылки на apibackuper и spcrawler (элементы `ref`: страницы остаются в «Загружаемых данных», адреса прежние). tgarc перенесён в конец списка как неразвиваемый. Порядок теперь совпадает с таблицей на обзорной странице.
 - **`downloaded-data/spcrawler`**: подпись в сайдбаре «spcrawler (SharePoint)», как у остальных сборщиков. `sidebar_label` во frontmatter перекрывает `label` у элемента `ref`, поэтому подпись задана в самой странице.
 
+## [Unreleased] — 2026-11-28: страница инструмента WebArchive Downloader Rust
+
+### Добавлено
+
+- **`instruments/tools/webarchive-downloader-rust`** — страница инструмента: CLI на Rust (`webarchive-downloader-rust`, MIT, v0.4.6 от 26.11.2026), который скачивает копию сайта из Wayback Machine на диск и переписывает ссылки на локальные относительные пути. Разобраны: обход CDX с пагинацией, выбор версии снимка (`latest`/`earliest`), последовательные загрузки, повторы с backoff (потолок паузы — сутки при 429 без `Retry-After`), продолжение прерванной работы, `--repair-output` и `--repair-local-links`, `--recover-existing`, проверка ссылок и режим `--strict-validate-links` с кодом 2, определение кодировок (BOM, `Content-Type`, `charset`, `@charset`, fallback Windows-1252), статический разбор JavaScript через oxc без правки операндов конкатенации, ленивый SSH-туннель как запасной маршрут, ручной workflow GitHub Actions «Archive website» с артефактом на 7 дней, публикация через GitHub Pages (`.nojekyll`) и GitLab Pages, ограничения (одна версия на URL, нет WARC, JavaScript не выполняется).
+
+### Изменено
+
+- **Сайдбар**: страница добавлена в «Программы и утилиты» → «Управление архивацией и Internet Archive».
+- **`instruments/tools/index`**: строка в сводной таблице, пункт в разделе «Управление архивацией и Internet Archive», строка в таблице «Какой результат нужен?» для зеркала на диске.
+- **`instruments/howto-collect/make-copy-website`**: раздел «Копия сайта из Wayback Machine» и ссылка в связанных материалах.
+
 ## [Unreleased] — 2026-10-29: мелкие правки раздела «Социальные сети»
 
 Пакет SM-6, последний из ревизии `temp/social-media-review-2026-10-28.md`.
