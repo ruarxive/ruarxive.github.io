@@ -209,7 +209,7 @@ snscrape, Twint и Nitter собирали Twitter без API. Все три н�
 
 ## Twitter в практике Ruarxive
 
-- В хранилище есть выгрузка [`OGDHub/gtwitter`](https://cdn.ruarxive.org/public/OGDHub/gtwitter/): 53 CSV-файла по официальным аккаунтам, 24,8 МБ, дата файлов — 17.08.2013. Есть также список аккаунтов в Google Sheets и база «Архивы государственных твиттеров» на hubofdata. Подробнее — [Сохранённые государственные ресурсы](/kb/projects/preserved-government#аккаунты-в-социальных-сетях).
+- В хранилище есть выгрузка [`OGDHub/gtwitter`](https://db.ruarxive.org/folders/OGDHub/gtwitter/): 53 CSV-файла по официальным аккаунтам, 24,8 МБ, дата файлов — 17.08.2013. Есть также список аккаунтов в Google Sheets и база «Архивы государственных твиттеров» на hubofdata. Подробнее — [Сохранённые государственные ресурсы](/kb/projects/preserved-government#аккаунты-в-социальных-сетях).
 - В марте 2022 года проект архивировал среди прочего аккаунты Twitter ([#5](https://t.me/ruarxive/5)), см. [Планы архивации](/kb/archive-plans).
 
 ## Право

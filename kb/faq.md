@@ -39,7 +39,7 @@ HTTP-запросами, ответами и метаданными. **WACZ** �
 [Глоссарий](/kb/glossary), [Открытие WARC](/kb/users/open-warc).
 
 ### Где посмотреть, какие сайты уже сохранены?
-Сначала [поиск на главной](/#search). Дальше — каталог
+Сначала поиск в [базе архивов](https://db.ruarxive.org/). Дальше — каталог
 [ruarxive-db](https://github.com/ruarxive/ruarxive-db), реестр
 [allarchives.csv](https://cdn.ruarxive.org/public/allarchives.csv) и
 [страница сохранённых проектов](/kb/preserved-projects-table) (там же — историческая

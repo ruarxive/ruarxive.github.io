@@ -62,10 +62,10 @@ last_update:
 
 По типам файлов: около 89 ГБ — WARC (`.warc.xz`, `.warc.gz`), около 58 ГБ — упакованные копии `.7z`. Рядом лежат CDX и журналы обхода.
 
-Файлы лежат в двух каталогах:
+Файлы перечислены в [базе архивов](https://db.ruarxive.org/collections/banks/). Они лежат в двух каталогах хранилища:
 
-- [`webcollect/banks/`](https://cdn.ruarxive.org/public/webcollect/banks/) — 1 622 файла;
-- [`webcollect2017/banks/`](https://cdn.ruarxive.org/public/webcollect2017/banks/) — 43 файла, выгрузки `jugra.ru` и `mteb.ru` от 20 июля 2017 года.
+- `webcollect/banks/` — 1 622 файла;
+- `webcollect2017/banks/` — 43 файла, выгрузки `jugra.ru` и `mteb.ru` от 20 июля 2017 года.
 
 Сводка по коллекции есть на странице [«Статистика: снимок»](/kb/resources/stats-snapshot).
 

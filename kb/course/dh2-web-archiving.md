@@ -356,7 +356,7 @@ wpull http://hse.ru --strip-session-id --no-check-certificate \
 
 ### Где взять архивы сайтов и данных?
 
-- [cdn.ruarxive.org/public/](https://cdn.ruarxive.org/public/)
+- [База архивов Ruarxive](https://db.ruarxive.org/)
 
 ### Где найти инструменты цифровой архивации?
 

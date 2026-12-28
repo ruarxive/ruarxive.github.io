@@ -17,7 +17,7 @@ keywords: [икмо, ростуризм, пфр, счётная палата, е
 
 5 июля 2022 года опубликован стартовый список из 144 ресурсов. Его собрал Константин Косенков ([#63](https://t.me/ruarxive/63)): [таблица](https://docs.google.com/spreadsheets/d/1KVYPhjOaYqDVzANYnNsnH-qV6w9kZ0Swu2jYdnBGsrw/edit?usp=sharing). В тот же день создан репозиторий кампании [ruarxive/ikmo-archive](https://github.com/ruarxive/ikmo-archive), но в нём только README с названием: списка сайтов и кода там нет.
 
-В снимке хранилища коллекция `ikmo` — 19 хостов, 113 файлов, 582 ГБ, даты файлов 14 марта – 19 апреля 2023 года: [webcollect2023/ikmo](https://cdn.ruarxive.org/public/webcollect2023/ikmo/). По имени хоста к избирательным комиссиям относятся izbirkom.sochi.ru (0,80 ГБ) и izbirkom.admkrsk.ru (0,30 ГБ). Основной объём — сайты муниципальных образований: amursk.ru (391 ГБ), dumast.ru (128 ГБ), vgmik.ru (20,5 ГБ), minusinsk.info (14,9 ГБ).
+В снимке хранилища коллекция `ikmo` — 19 хостов, 113 файлов, 582 ГБ, даты файлов 14 марта – 19 апреля 2023 года: [webcollect2023/ikmo](https://db.ruarxive.org/folders/webcollect2023/ikmo/). По имени хоста к избирательным комиссиям относятся izbirkom.sochi.ru (0,80 ГБ) и izbirkom.admkrsk.ru (0,30 ГБ). Основной объём — сайты муниципальных образований: amursk.ru (391 ГБ), dumast.ru (128 ГБ), vgmik.ru (20,5 ГБ), minusinsk.info (14,9 ГБ).
 
 Список на старте (144 ресурса) и папка в снимке (19 хостов) — разные срезы. Эта страница не утверждает, что остальные адреса из таблицы не сохранялись: в известном снимке каталога их в папке `ikmo` нет.
 
@@ -25,7 +25,7 @@ keywords: [икмо, ростуризм, пфр, счётная палата, е
 
 20 октября 2022 года начата срочная архивация из-за ликвидации агентства ([#78](https://t.me/ruarxive/78)). В каталоге госдоменов на тот момент в посте названы russiatourism.ru, last.russiatourism.ru, opendata.russiatourism.ru, opendata2.russiatourism.ru, reestr.russiatourism.ru, rgo.russiatourism.ru и www2.russiatourism.ru.
 
-В [webcollect2023/gov](https://cdn.ruarxive.org/public/webcollect2023/gov/) дата файлов 29 марта 2023 года: tourism.gov.ru (5,1 ГБ), grant.tourism.gov.ru (0,33 ГБ), opendata.russiatourism.ru (0,26 ГБ), ev.tourism.gov.ru и efrta.tourism.gov.ru.
+В коллекции [gov](https://db.ruarxive.org/collections/gov/) дата файлов 29 марта 2023 года: [tourism.gov.ru](https://db.ruarxive.org/sites/tourism.gov.ru/) (5,1 ГБ), [grant.tourism.gov.ru](https://db.ruarxive.org/sites/grant.tourism.gov.ru/) (0,33 ГБ), [opendata.russiatourism.ru](https://db.ruarxive.org/sites/opendata.russiatourism.ru/) (0,26 ГБ), [ev.tourism.gov.ru](https://db.ruarxive.org/sites/ev.tourism.gov.ru/) и [efrta.tourism.gov.ru](https://db.ruarxive.org/sites/efrta.tourism.gov.ru/).
 
 ## ПФР и ФСС
 
@@ -53,8 +53,8 @@ keywords: [икмо, ростуризм, пфр, счётная палата, е
 **Статус площадки — на 19.11.2026, архива — на 28.12.2026**
 
 - **Площадка.** fedstat.ru по открытым обзорам («Если быть точным» и др.) продолжает работать; срок вывода из эксплуатации сдвигали на конец 2026 года. На смену планируется ГИС «Цифровая аналитическая платформа» (ЦАП). В апреле 2026 года ЕМИСС включили в инфраструктуру электронного правительства ([постановление, обзор Digital Russia](https://d-russia.ru/emiss-vklyuchena-v-infrastrukturu-elektronnogo-pravitelstva-postanovlenie.html)). Часть показателей на ЕМИСС перестала обновляться или скрыта — это отдельный риск потери данных, даже пока сайт отвечает.
-- **Архив Ruarxive.** Сбор 2025 года лежит в [webcollect2025/rosstat](https://cdn.ruarxive.org/public/webcollect2025/rosstat/): 68 сайтов, 339,9 ГБ, из них WARC 329,1 ГБ, даты файлов 14–21.05.2025. Это rosstat.gov.ru (32,0 ГБ), www.rosstat.gov.ru и 66 региональных поддоменов вида `61.rosstat.gov.ru`. Крупнейшие региональные — 61 (19,1 ГБ), 43 (12,0 ГБ) и 34 (10,3 ГБ). Все обходы завершены: в журналах есть строка `FINISHED`. Ещё 18 папок пустые: адреса 15, 17, 19, 20, 45, 47, 49, 50, 79, 83 и 86–93 не нашлись в DNS.
-- **Чего в сборе нет.** fedstat.ru в папке 2025 года отсутствует, хотя в посте он назван. Более ранние слепки: fedstat.ru в `dataportals` (0,09 ГБ, файл 10.04.2022), дамп [datacollect/fedstat.ru/dump_20130805](https://cdn.ruarxive.org/public/datacollect/fedstat.ru/dump_20130805/) (6,8 ГБ), территориальные органы — коллекция `gks2018` на странице [«Консервированное государство»](/kb/projects/preserved-government).
+- **Архив Ruarxive.** Сбор 2025 года лежит в коллекции [rosstat](https://db.ruarxive.org/collections/rosstat/): 68 сайтов, 339,9 ГБ, из них WARC 329,1 ГБ, даты файлов 14–21.05.2025. Это rosstat.gov.ru (32,0 ГБ), www.rosstat.gov.ru и 66 региональных поддоменов вида `61.rosstat.gov.ru`. Крупнейшие региональные — 61 (19,1 ГБ), 43 (12,0 ГБ) и 34 (10,3 ГБ). Все обходы завершены: в журналах есть строка `FINISHED`. Ещё 18 папок пустые: адреса 15, 17, 19, 20, 45, 47, 49, 50, 79, 83 и 86–93 не нашлись в DNS.
+- **Чего в сборе нет.** fedstat.ru в папке 2025 года отсутствует, хотя в посте он назван. Более ранние слепки: fedstat.ru в `dataportals` (0,09 ГБ, файл 10.04.2022), дамп [datacollect/fedstat.ru](https://db.ruarxive.org/folders/datacollect/fedstat.ru/) от 05.08.2013 (6,8 ГБ), территориальные органы — коллекция `gks2018` на странице [«Консервированное государство»](/kb/projects/preserved-government).
 - **Практический вывод.** Пока fedstat.ru открыт, важные показатели сохраняйте сами (скрин/выгрузка/WARC). Свежего архива ЕМИСС в известных списках файлов нет. Наличие папок 2024–2025 годов проверяйте [поиском на главной](/#search): в `allarchives.csv` от 12.12.2023 их нет.
 
 ## Связанные материалы

@@ -44,7 +44,7 @@ Coub (coub.com) — сервис коротких зацикленных вид�
 
 В каждой записи Hot есть `file_versions.html5`: отдельные URL видео (mp4 без звука, варианты `higher`, `high`, `med`) и звука (mp3, `high` и `med`) на `coub-anubis-a.akamaized.net`, у каждого варианта поле `size` в байтах. Сумма `size` для видео `higher` по всем 1 966 записям — 4 356 827 292 байта (4,36 ГБ). Сумма `size` для звука `high` — 3 948 617 477 байт (3,95 ГБ); у 6 записей этого варианта нет. Это размеры роликов, которые API перечислил в марте 2022 года. К 55 ГБ из поста #18 они не приводятся: в JSONL нет скачанных видеофайлов.
 
-Поиск по реестру `allarchives.csv` от 12.12.2023 на строку `coub` даёт две строки. Обе — файл с именем `coub.com` внутри чужих обходов коллекции `culture2022`: [kkbbd.com](https://cdn.ruarxive.org/public/webcollect2022/culture2022/kkbbd.com/coub.com) (3 байта, дата в реестре 06.05.2022) и [knife.media](https://cdn.ruarxive.org/public/webcollect2022/culture2022/knife.media/coub.com) (4 байта, 11.05.2022). Поиск на archive.org `uploader:ruarxive AND coub` 14.10.2026 находит 0 записей.
+Поиск по реестру `allarchives.csv` от 12.12.2023 на строку `coub` даёт две строки. Обе — каталог `coub.com` внутри чужих обходов папки [`culture2022`](https://db.ruarxive.org/folders/webcollect2022/culture2022/): kkbbd.com (06.05.2022) и knife.media (11.05.2022). Реестр записал эти каталоги как файлы, а вместо размера указал число объектов в них — 3 и 4. Поиск на archive.org `uploader:ruarxive AND coub` 14.10.2026 находит 0 записей.
 
 ## Как собраны метаданные
 

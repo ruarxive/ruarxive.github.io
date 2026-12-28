@@ -38,7 +38,7 @@ last_update:
 | Инструмент | Что делает |
 | :--- | :--- |
 | **[russia-blocked](/kb/instruments/ruarxive-tools/russia-blocked)** | Ежемесячно проверяет около 2 250 госсайтов: открываются ли они из-за рубежа и из России, есть ли они в Wayback Machine и Common Crawl. Результаты — на [ruarxive.org/russia-blocked](https://ruarxive.org/russia-blocked/), данные открыты |
-| **[ruarxive-db](/kb/instruments/ruarxive-tools/ruarxive-db)** | Открытый каталог хранилища: коллекции, записи о ресурсах и ссылки на файлы в YAML, JSONL, Parquet и DuckDB. Из него строятся статистика и поиск «Есть ли сайт в архиве?» на главной странице |
+| **[ruarxive-db](/kb/instruments/ruarxive-tools/ruarxive-db)** | Открытый каталог хранилища: коллекции, записи о ресурсах и ссылки на файлы в YAML, JSONL, Parquet и DuckDB. Из него строятся [база архивов](https://db.ruarxive.org/) и статистика на главной странице |
 
 ## Что получается на выходе
 
@@ -78,7 +78,7 @@ WARC из сборщиков Ruarxive пишут только `wparc warc` и fi
 
 | Задача | Инструмент |
 | :--- | :--- |
-| Проверить, не сохранён ли ресурс раньше | Поиск на [главной странице](https://ruarxive.org/) или **[ruarxive-db](/kb/instruments/ruarxive-tools/ruarxive-db)** |
+| Проверить, не сохранён ли ресурс раньше | [База архивов](https://db.ruarxive.org/) или **[ruarxive-db](/kb/instruments/ruarxive-tools/ruarxive-db)** |
 | Узнать, открывается ли госсайт из-за рубежа и есть ли он в Wayback Machine | **[russia-blocked](/kb/instruments/ruarxive-tools/russia-blocked)** |
 | Выгрузить записи, страницы и медиа сайта на WordPress | **[wparc](/kb/instruments/ruarxive-tools/wparc)** |
 | Скачать публичную папку с Яндекс.Диска | **[ydiskarc](/kb/instruments/ruarxive-tools/ydiskarc)** |

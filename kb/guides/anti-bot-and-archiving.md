@@ -25,7 +25,7 @@ keywords: [капча, 403, robots, архивация]
 2. **Снизить нагрузку.** Частые параллельные запросы сами вызывают временный отказ. Паузы и лимит скорости описаны в [стратегиях сбора](/kb/guides/collection-strategies). Это вежливость к серверу, а не способ спрятать краулер.
 3. **Соблюдать robots.txt там, где краулер его читает.** У Wget это режим по умолчанию; у Browsertrix нужен флаг `--robots` — см. [robots.txt для архивиста](/kb/guides/robots-txt-for-archiving).
 4. **Взять данные официальным путём.** REST API WordPress ([wparc](/kb/instruments/howto-collect/make-copy-site-wordpress)), открытый API портала, выгрузка своего аккаунта ([Data Take-Out](/kb/instruments/data-take-out/data-take-out-main)).
-5. **Попросить копию у владельца** или проверить, нет ли её в [Wayback Machine](/kb/similar/internet-archive) и через [поиск на главной](/#search).
+5. **Попросить копию у владельца** или проверить, нет ли её в [Wayback Machine](/kb/similar/internet-archive) и через поиск в [базе архивов](https://db.ruarxive.org/).
 6. **Записать отказ.** URL, дата, код ответа и скриншот заглушки нужны, чтобы позже не принять пустой архив за полный.
 
 Вход в свой аккаунт, если раздел и так вам доступен, описан отдельно: [архивация после входа](/kb/guides/authenticated-crawling). Это не обход защиты.

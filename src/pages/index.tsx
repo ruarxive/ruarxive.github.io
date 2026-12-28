@@ -45,10 +45,10 @@ function HomepageHeader() {
         </div>
         <p className={styles.heroStats}>
           <Link to="#stats">
-            {formatBytes(totals.bytes)} • {count(totals.domains, RESOURCE_FORMS)} •{' '}
+            {formatBytes(totals.bytes)} • {count(totals.resources, RESOURCE_FORMS)} •{' '}
             {count(totals.collections, COLLECTION_FORMS)}
           </Link>{' '}
-          — по последним известным спискам файлов хранилища ({sourcesPeriod()}), часть папок не учтена
+          — по последним известным спискам файлов хранилища ({sourcesPeriod()}), часть файлов не учтена
         </p>
       </div>
     </header>

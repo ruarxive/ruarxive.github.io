@@ -15,10 +15,10 @@ import {
   formatNumber,
   plural,
 } from '@site/src/utils/format';
-import { sourceLabel, sourcesPeriod } from '@site/src/utils/archiveStats';
+import { DB_URL, sourceLabel, sourcesPeriod } from '@site/src/utils/archiveStats';
 import styles from './styles.module.css';
 
-const PUBLIC_PREFIX = 'https://cdn.ruarxive.org/public/';
+const MAX_FORMATS = 5;
 const FORMAT_COLORS = ['#0078e6', '#00a3a3', '#f2a900', '#7b61ff', '#e5533d', '#9aa5b1'];
 
 function percent(part: number, total: number): string {
@@ -72,15 +72,10 @@ function TopCollections() {
       <h3>Крупнейшие коллекции</h3>
       <ul className={clsx(styles.bars, styles.barsNamed)}>
         {stats.topCollections.map((c) => {
-          const title = c.title ?? c.name;
           return (
             <BarRow
-              key={c.name}
-              label={
-                <span title={`Код в хранилище: ${c.name}`}>
-                  {c.dir ? <a href={PUBLIC_PREFIX + c.dir}>{title}</a> : title}
-                </span>
-              }
+              key={c.id}
+              label={<a href={c.catalogued ? `${DB_URL}/collections/${c.id}/` : `${DB_URL}/folders/${c.id}`}>{c.title ?? c.id}</a>}
               value={formatBytes(c.bytes)}
               share={c.bytes / max}
             />
@@ -88,8 +83,8 @@ function TopCollections() {
         })}
       </ul>
       <p className={styles.caption}>
-        Названия — из каталога ruarxive-db; если коллекция в нём не описана, показан её код в хранилище. Ссылка
-        открывает папку коллекции, если все её файлы лежат в одной папке.
+        Ссылки ведут на страницы <a href={DB_URL}>базы архивов</a>. Если папка хранилища ещё не описана в каталоге,
+        вместо названия показан путь к ней.
       </p>
     </div>
   );
@@ -122,11 +117,6 @@ function Sources() {
             {unknownPeriod && ` — в том числе для сборов ${unknownPeriod} годов`}. Их объём не учтён.
           </li>
         )}
-        {/* Re-check after updating the file lists: as of 13.12.2025 neither list contains this WARC. */}
-        <li>
-          В известных списках есть не все архивы проекта: например, в них нет основного WARC-архива «Эха Москвы»
-          (около 173 ГБ).
-        </li>
         {catalog && (
           <li>
             Каталог <a href={catalog.url}>ruarxive-db</a> описывает {count(catalog.collections, COLLECTION_FORMS)} и{' '}
@@ -140,13 +130,22 @@ function Sources() {
   );
 }
 
+/** The largest types of files; the rest are added up. */
+function largestFormats() {
+  const known = stats.kinds.filter((k) => k.key !== 'other').sort((a, b) => b.bytes - a.bytes);
+  const shown = known.slice(0, MAX_FORMATS);
+  const bytes = stats.totals.bytes - shown.reduce((sum, k) => sum + k.bytes, 0);
+  return [...shown, { key: 'other', label: 'Прочее', bytes }];
+}
+
 function Formats() {
-  const total = stats.formats.reduce((sum, f) => sum + f.bytes, 0);
+  const formats = largestFormats();
+  const total = stats.totals.bytes;
   return (
     <div className={styles.panel}>
       <h3>Форматы хранения</h3>
       <div className={styles.stack} role="img" aria-label="Доли форматов в объёме архива">
-        {stats.formats.map((f, i) => (
+        {formats.map((f, i) => (
           <span
             key={f.key}
             className={styles.stackPart}
@@ -155,7 +154,7 @@ function Formats() {
         ))}
       </div>
       <ul className={styles.legend}>
-        {stats.formats.map((f, i) => (
+        {formats.map((f, i) => (
           <li key={f.key}>
             <span className={styles.swatch} style={{ background: FORMAT_COLORS[i] }} />
             {f.label} — {formatBytes(f.bytes)} ({percent(f.bytes, total)})
@@ -176,13 +175,13 @@ export default function HomepageDashboard(): JSX.Element {
       <div className="container">
         <h2 className={styles.title}>Архив в цифрах</h2>
         <p className={styles.subtitle}>
-          По последним известным спискам файлов хранилища ({sourcesPeriod()}). Часть папок и архивов в них не
-          попала, поэтому реальный объём больше — подробнее в блоке «<Link to="#stats-sources">Откуда эти цифры</Link>».
+          По последним известным спискам файлов хранилища ({sourcesPeriod()}). Часть файлов в них не попала,
+          поэтому реальный объём больше — подробнее в блоке «<Link to="#stats-sources">Откуда эти цифры</Link>».
         </p>
         <div className={clsx('row', styles.kpis)}>
           <Kpi value={formatBytes(totals.bytes)} label="объём архивов" />
           <Kpi value={formatNumber(totals.files)} label={plural(totals.files, FILE_FORMS)} />
-          <Kpi value={formatNumber(totals.domains)} label={plural(totals.domains, RESOURCE_FORMS)} />
+          <Kpi value={formatNumber(totals.resources)} label={plural(totals.resources, RESOURCE_FORMS)} />
           <Kpi value={formatNumber(totals.collections)} label={plural(totals.collections, COLLECTION_FORMS)} />
         </div>
         <div className="row">
