@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-12",
+  "generatedAt": "2026-12-28",
   "sources": [
+    {
+      "kind": "snapshot",
+      "file": "files_20261228_123229.jsonl.zst",
+      "url": "https://github.com/ruarxive/ruarxive-db",
+      "date": "2026-12-28",
+      "dirs": [
+        "armenia2024",
+        "mirrors2010",
+        "webcollect2024",
+        "webcollect2025"
+      ],
+      "files": 2726,
+      "bytes": 596400808983,
+      "skippedRows": 0
+    },
     {
       "kind": "snapshot",
       "file": "files_20251213_174144.jsonl.zst",
@@ -43,23 +58,19 @@
     }
   ],
   "unknownDirs": [
-    "apibackuper",
-    "armenia2024",
-    "mirrors2010",
-    "webcollect2024",
-    "webcollect2025"
+    "apibackuper"
   ],
   "catalog": {
     "url": "https://github.com/ruarxive/ruarxive-db",
     "collections": 89,
     "records": 2641,
-    "uncatalogued": 107
+    "uncatalogued": 117
   },
   "totals": {
-    "bytes": 13940464714244,
-    "files": 88598,
-    "domains": 3322,
-    "collections": 182
+    "bytes": 14536865523227,
+    "files": 91324,
+    "domains": 3453,
+    "collections": 192
   },
   "byYear": [
     {
@@ -74,8 +85,8 @@
     },
     {
       "year": "2010",
-      "bytes": 1544340452,
-      "files": 9
+      "bytes": 1589370457,
+      "files": 10
     },
     {
       "year": "2011",
@@ -139,50 +150,50 @@
     },
     {
       "year": "2023",
-      "bytes": 2324503585417,
-      "files": 327
+      "bytes": 2383907679415,
+      "files": 396
     },
     {
       "year": "2024",
-      "bytes": 620517662,
-      "files": 5
+      "bytes": 159540939252,
+      "files": 195
     },
     {
       "year": "2025",
-      "bytes": 7812383757,
-      "files": 7
+      "bytes": 385843647147,
+      "files": 2473
     }
   ],
   "formats": [
     {
       "key": "warc",
       "label": "WARC",
-      "bytes": 10615361474541
+      "bytes": 11181205668151
     },
     {
       "key": "db",
       "label": "Базы данных",
-      "bytes": 913115006777
+      "bytes": 926012380985
     },
     {
       "key": "index",
       "label": "Индексы CDX",
-      "bytes": 45701732874
+      "bytes": 46552229626
     },
     {
       "key": "log",
       "label": "Логи сбора",
-      "bytes": 310023103879
+      "bytes": 316770077624
     },
     {
       "key": "packed",
       "label": "Архивы (7z, xz, zip и др.)",
-      "bytes": 1790730169011
+      "bytes": 1799661743283
     },
     {
       "key": "other",
       "label": "Прочее",
-      "bytes": 265533227162
+      "bytes": 266663423558
     }
   ],
   "topCollections": [
@@ -197,9 +208,9 @@
     {
       "name": "deathwatch",
       "title": "Мониторинг закрытия сайтов",
-      "bytes": 1741027442934,
-      "files": 31,
-      "domains": 5,
+      "bytes": 1749621558878,
+      "files": 71,
+      "domains": 9,
       "dir": ""
     },
     {
