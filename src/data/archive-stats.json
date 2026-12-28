@@ -72,9 +72,9 @@
   "unknownDirs": [],
   "catalog": {
     "url": "https://github.com/ruarxive/ruarxive-db",
-    "collections": 97,
-    "records": 2754,
-    "uncatalogued": 74
+    "collections": 115,
+    "records": 3546,
+    "uncatalogued": 3
   },
   "totals": {
     "bytes": 14503336380727,
@@ -233,7 +233,7 @@
     },
     {
       "name": "gov2020",
-      "title": null,
+      "title": "Государственные сайты, 2020",
       "bytes": 821846805184,
       "files": 554,
       "domains": 33,
@@ -241,7 +241,7 @@
     },
     {
       "name": "gov2018",
-      "title": null,
+      "title": "Государственные сайты, 2018",
       "bytes": 795626698150,
       "files": 5167,
       "domains": 253,
@@ -257,7 +257,7 @@
     },
     {
       "name": "ikmo",
-      "title": null,
+      "title": "Избирательные комиссии муниципальных образований, 2023",
       "bytes": 581849475042,
       "files": 113,
       "domains": 19,
