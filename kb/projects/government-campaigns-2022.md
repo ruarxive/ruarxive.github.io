@@ -17,7 +17,7 @@ keywords: [икмо, ростуризм, пфр, счётная палата, е
 
 5 июля 2022 года опубликован стартовый список из 144 ресурсов. Его собрал Константин Косенков ([#63](https://t.me/ruarxive/63)): [таблица](https://docs.google.com/spreadsheets/d/1KVYPhjOaYqDVzANYnNsnH-qV6w9kZ0Swu2jYdnBGsrw/edit?usp=sharing). В тот же день создан репозиторий кампании [ruarxive/ikmo-archive](https://github.com/ruarxive/ikmo-archive), но в нём только README с названием: списка сайтов и кода там нет.
 
-В снимке хранилища коллекция `ikmo` — 19 хостов, 113 файлов, 582 ГБ, даты файлов 14 марта – 19 апреля 2023 года: [webcollect2023/ikmo](https://db.ruarxive.org/folders/webcollect2023/ikmo/). По имени хоста к избирательным комиссиям относятся izbirkom.sochi.ru (0,80 ГБ) и izbirkom.admkrsk.ru (0,30 ГБ). Основной объём — сайты муниципальных образований: amursk.ru (391 ГБ), dumast.ru (128 ГБ), vgmik.ru (20,5 ГБ), minusinsk.info (14,9 ГБ).
+В снимке хранилища коллекция `ikmo` — 19 хостов, 117 файлов, 583 ГБ, даты файлов 14 марта – 19 апреля 2023 года: [webcollect2023/ikmo](https://db.ruarxive.org/folders/webcollect2023/ikmo/). По имени хоста к избирательным комиссиям относятся izbirkom.sochi.ru (0,80 ГБ) и izbirkom.admkrsk.ru (0,30 ГБ). Основной объём — сайты муниципальных образований: amursk.ru (391 ГБ), dumast.ru (128 ГБ), vgmik.ru (20,5 ГБ), minusinsk.info (14,9 ГБ).
 
 Список на старте (144 ресурса) и папка в снимке (19 хостов) — разные срезы. Эта страница не утверждает, что остальные адреса из таблицы не сохранялись: в известном снимке каталога их в папке `ikmo` нет.
 

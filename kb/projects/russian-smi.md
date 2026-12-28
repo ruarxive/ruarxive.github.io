@@ -124,7 +124,7 @@ WARC от 03–04.03.2022, коллекция [`novayagazeta2022`](https://db.ru
 | «Частный корреспондент» (chaskor.ru) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/chaskor.ru/chaskor.ru.warc.gz) | 5,7 ГБ | 27.03.2022 | краткая недоступность сайта ([#26](https://t.me/ruarxive/26)) |
 | holod.media | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/holod.media/holod.media.warc.gz) | 3,3 ГБ | 11.04.2022 | карточка помечена «не собран», основание — блокировка Роскомнадзора; файл в реестре есть |
 | ItsMyCity (itsmycity.ru) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/itsmycity.ru/itsmycity.ru.warc.gz) | 661 МБ | 05.03.2022 | карточка: реестр иностранных агентов. Отдельного поста в канале нет |
-| forbes.ru | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/forbes.ru/forbes.ru.warc.gz) | 483 МБ | 01.06.2022 | отдельной карточки и поста в канале нет |
+| forbes.ru | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/forbes.ru/forbes.ru.warc.gz) | 483 МБ | 01.06.2022 | карточка заведена по списку файлов, поста в канале нет |
 | Полигон (poligon.media) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/poligon.media/poligon.media.warc.gz) | 396 МБ | 26.03.2022 | карточка: реестр иностранных агентов |
 | DOXA (news.doxajournal.ru) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/news.doxajournal.ru/news.doxajournal.ru.warc.gz) | 113 МБ | 14.03.2022 | копия к 17.03 ([#18](https://t.me/ruarxive/18)), в списке сохранённых 23.03 ([#23](https://t.me/ruarxive/23)) |
 | «Агентура» (agentura.ru) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/agentura.ru/agentura.ru.warc.gz) | 85 МБ | 20.03.2022 | в списке сохранённых 23.03 ([#23](https://t.me/ruarxive/23)); карточка: реестр иностранных агентов |
@@ -143,7 +143,7 @@ WARC от 03–04.03.2022, коллекция [`novayagazeta2022`](https://db.ru
 | holod.media | не собран | 11.04.2022 08:41, FINISHED. Последняя сессия в журнале — 2 402 файла и 282,0 МиБ за 50 минут. CDX по всему файлу длиннее, см. ниже |
 | The Bell | собирается | 08.04.2022 08:17, принудительная остановка. В конце журнала путь, в который подставлен алфавит base64 |
 | Wonderzine | собирается | 12.04.2022 15:42, принудительная остановка |
-| forbes.ru | карточки нет | 01.06.2022 07:01, принудительная остановка |
+| forbes.ru | собран | 01.06.2022 07:01, принудительная остановка |
 | Regnum | собран | журнал открывает `regnum.ru.warc.gz` 05.11.2022 в 07:02 и обрывается 13.11.2022 в 19:21 |
 | Росбалт | собран | принудительная остановка 13.11.2022 в 19:21, в ту же минуту, что и Regnum |
 | «Агентура» | собран | 20.03.2022, FINISHED за 50 минут: 1 789 файлов, 105,9 МиБ. Ответов 200 — 1 789, из них HTML 557; ответов 404 — 1 147 |
@@ -186,13 +186,13 @@ WARC от 03–04.03.2022, коллекция [`novayagazeta2022`](https://db.ru
 | «Важные истории» (istories.media) | [ZIP](https://cdn.ruarxive.org/public/webcollect2022/media2022/istories.media_telegram/istories_media_telegram_2022-03-05.zip) | 1,9 ГБ | 05.03.2022 |
 | «Дождь» (только сообщения) | [ZIP](https://cdn.ruarxive.org/public/webcollect2022/media2022/tvrain_ru_telegram_msg/tvrain.ru_telegram_msg-2022-03-08.zip) | 9,2 МБ | 08.03.2022 |
 
-«Дождь» и «Важные истории» — нежелательные организации, см. предупреждение в начале страницы. Вещание «Дождя» в РФ прекращено в начале марта 2022 года. WARC сайта tvrain.ru в реестре от 12.12.2023 нет: сохранены только выгрузки Telegram. Карточка полной выгрузки в каталоге не заведена; карточка выгрузки сообщений указывает блокировку Роскомнадзора.
+«Дождь» и «Важные истории» — нежелательные организации, см. предупреждение в начале страницы. Вещание «Дождя» в РФ прекращено в начале марта 2022 года. WARC сайта tvrain.ru в реестре от 12.12.2023 нет: сохранены только выгрузки Telegram. Карточка выгрузки сообщений указывает блокировку Роскомнадзора; [карточка полной выгрузки](https://db.ruarxive.org/records/tvrain-ru-telegram-20220329/) заведена по списку файлов и причину не называет.
 
 [Карточка](https://db.ruarxive.org/records/t-me-3/) канала ТВ2 («Новости Томска и Сибири») помечена «собран» 08.03.2022: редакция анонсировала удаление канала. Ссылка в карточке ведёт в каталог `webcollect2023/media/tv2news1-telegram/`. В реестре от 12.12.2023 этого архива нет.
 
 ## Коллекция `media`, 2013–2020
 
-В каталоге коллекции за эти годы пять карточек: rusplt.ru, old.kronvestnik.ru, inrussia.com, russlife.ru и lysova.love. В тех же папках `webcollect/media`, `webcollect2017/media`, `webcollect2018/media` и `webcollect2020/media` лежат ещё ulgrad.ru, magazines.russ.ru, rusrep.ru и vedomosti.ru. Индекс хранилища относит их к коллекции `media`. С декабря 2026 года в ней есть и папка `webcollect2024/media` с сайтами sobesednik.ru и polit.ru; в таблицу ниже они не входят. Дата в имени папки вида `домен-ГГГГ-ММ-ДД-хеш` — дата обхода; дата файла в реестре может быть датой выкладки.
+В каталоге коллекции за эти годы десять карточек: rusplt.ru, old.kronvestnik.ru, inrussia.com, russlife.ru, lysova.love, ulgrad.ru, magazines.russ.ru, rusrep.ru, vedomosti.ru и novosti-kosmonavtiki.ru (2,4 ГБ, папка `webcollect2018/space`, в таблице ниже его нет). С декабря 2026 года в ней есть и папка `webcollect2024/media` с сайтами sobesednik.ru и polit.ru; в таблицу ниже они не входят. Дата в имени папки вида `домен-ГГГГ-ММ-ДД-хеш` — дата обхода; дата файла в реестре может быть датой выкладки.
 
 | Сайт | Файл | Объём | Когда собрано |
 |---|---|---:|---|

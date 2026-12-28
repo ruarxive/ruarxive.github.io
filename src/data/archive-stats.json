@@ -78,25 +78,25 @@
         "dataportals",
         "webcollect2022"
       ],
-      "files": 13,
-      "bytes": 186539423443,
+      "files": 14,
+      "bytes": 186542173366,
       "skippedRows": 0
     }
   ],
   "unknownDirs": [],
   "catalog": {
     "url": "https://github.com/ruarxive/ruarxive-db",
-    "collections": 97,
-    "records": 2754,
-    "files": 39109,
-    "bytes": 9036550617743,
-    "uncatalogued": 75
+    "collections": 115,
+    "records": 3546,
+    "files": 73681,
+    "bytes": 14615273167383,
+    "uncatalogued": 3
   },
   "totals": {
-    "bytes": 14689875804170,
-    "files": 123311,
+    "bytes": 14689878554093,
+    "files": 123312,
     "resources": 3454,
-    "collections": 165
+    "collections": 111
   },
   "byYear": [
     {
@@ -171,8 +171,8 @@
     },
     {
       "year": "2022",
-      "bytes": 1167368893637,
-      "files": 1671
+      "bytes": 1167371643560,
+      "files": 1672
     },
     {
       "year": "2023",
@@ -242,8 +242,8 @@
     {
       "key": "archive",
       "label": "Архивы (7z, xz, zip и др.)",
-      "bytes": 1497737059435,
-      "files": 9381
+      "bytes": 1497739809358,
+      "files": 9382
     },
     {
       "key": "other",
@@ -266,7 +266,7 @@
       "files": 7154,
       "bytes": 2559466445839,
       "resources": 196,
-      "records": 197
+      "records": 205
     },
     {
       "id": "deathwatch",
@@ -280,7 +280,7 @@
       "files": 58,
       "bytes": 1744492302547,
       "resources": 7,
-      "records": 5
+      "records": 7
     },
     {
       "id": "moscowgov",
@@ -295,28 +295,28 @@
       "records": 184
     },
     {
-      "id": "webcollect2020/gov2020/",
-      "title": null,
-      "catalogued": false,
+      "id": "gov2020",
+      "title": "Государственные сайты, 2020",
+      "catalogued": true,
       "folders": [
         "webcollect2020/gov2020/"
       ],
       "files": 554,
       "bytes": 821846805184,
       "resources": 33,
-      "records": 0
+      "records": 33
     },
     {
-      "id": "webcollect2018/gov2018/",
-      "title": null,
-      "catalogued": false,
+      "id": "gov2018",
+      "title": "Государственные сайты, 2018",
+      "catalogued": true,
       "folders": [
         "webcollect2018/gov2018/"
       ],
       "files": 5167,
       "bytes": 795626698150,
       "resources": 253,
-      "records": 0
+      "records": 141
     },
     {
       "id": "mvd",
@@ -331,16 +331,17 @@
       "records": 9
     },
     {
-      "id": "webcollect2023/ikmo/",
-      "title": null,
-      "catalogued": false,
+      "id": "ikmo",
+      "title": "Избирательные комиссии муниципальных образований, 2023",
+      "catalogued": true,
       "folders": [
-        "webcollect2023/ikmo/"
+        "webcollect2023/ikmo/",
+        "webcollect2023/ikmo_done/"
       ],
-      "files": 113,
-      "bytes": 581849475042,
+      "files": 117,
+      "bytes": 582911146607,
       "resources": 19,
-      "records": 0
+      "records": 26
     },
     {
       "id": "ras",
@@ -378,7 +379,7 @@
       "files": 1116,
       "bytes": 365802493470,
       "resources": 61,
-      "records": 43
+      "records": 82
     }
   ]
 }
