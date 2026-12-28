@@ -19,11 +19,23 @@
     },
     {
       "kind": "snapshot",
+      "file": "files_20261013_172211.jsonl",
+      "url": "https://github.com/ruarxive/ruarxive-db",
+      "date": "2026-10-13",
+      "dirs": [
+        "OGDHub",
+        "apibackuper"
+      ],
+      "files": 49998,
+      "bytes": 87890940374,
+      "skippedRows": 0
+    },
+    {
+      "kind": "snapshot",
       "file": "files_20251213_174144.jsonl.zst",
       "url": "https://github.com/ruarxive/ruarxive-db",
       "date": "2025-12-13",
       "dirs": [
-        "OGDHub",
         "datacollect",
         "ftpmirrors",
         "mirrors",
@@ -32,8 +44,8 @@
         "webcollect2017",
         "wikicollect"
       ],
-      "files": 62639,
-      "bytes": 8022580225775,
+      "files": 59040,
+      "bytes": 8004541604357,
       "skippedRows": 0
     },
     {
@@ -52,25 +64,23 @@
         "webcollect2023",
         "webtimedcoll"
       ],
-      "files": 25959,
-      "bytes": 5917884488469,
+      "files": 11534,
+      "bytes": 5814503027013,
       "skippedRows": 18
     }
   ],
-  "unknownDirs": [
-    "apibackuper"
-  ],
+  "unknownDirs": [],
   "catalog": {
     "url": "https://github.com/ruarxive/ruarxive-db",
     "collections": 97,
     "records": 2754,
-    "uncatalogued": 109
+    "uncatalogued": 74
   },
   "totals": {
-    "bytes": 14536865523227,
-    "files": 91324,
+    "bytes": 14503336380727,
+    "files": 123298,
     "domains": 3453,
-    "collections": 192
+    "collections": 191
   },
   "byYear": [
     {
@@ -120,13 +130,13 @@
     },
     {
       "year": "2017",
-      "bytes": 6038031434063,
-      "files": 28683
+      "bytes": 6022088040279,
+      "files": 27315
     },
     {
       "year": "2018",
-      "bytes": 797553086757,
-      "files": 12825
+      "bytes": 710115050391,
+      "files": 6283
     },
     {
       "year": "2019",
@@ -135,8 +145,8 @@
     },
     {
       "year": "2020",
-      "bytes": 1470653057296,
-      "files": 5358
+      "bytes": 1540505370585,
+      "files": 49886
     },
     {
       "year": "2021",
@@ -145,13 +155,13 @@
     },
     {
       "year": "2022",
-      "bytes": 981134883731,
-      "files": 6292
+      "bytes": 981134858291,
+      "files": 1669
     },
     {
       "year": "2023",
-      "bytes": 2383907679415,
-      "files": 396
+      "bytes": 2383907679216,
+      "files": 375
     },
     {
       "year": "2024",
@@ -168,32 +178,32 @@
     {
       "key": "warc",
       "label": "WARC",
-      "bytes": 11181205668151
+      "bytes": 11582706358441
     },
     {
       "key": "db",
       "label": "Базы данных",
-      "bytes": 926012380985
+      "bytes": 925628684089
     },
     {
       "key": "index",
       "label": "Индексы CDX",
-      "bytes": 46552229626
+      "bytes": 47324782502
     },
     {
       "key": "log",
       "label": "Логи сбора",
-      "bytes": 316770077624
+      "bytes": 316989961011
     },
     {
       "key": "packed",
       "label": "Архивы (7z, xz, zip и др.)",
-      "bytes": 1799661743283
+      "bytes": 1294171242223
     },
     {
       "key": "other",
       "label": "Прочее",
-      "bytes": 266663423558
+      "bytes": 336515352461
     }
   ],
   "topCollections": [
@@ -224,16 +234,16 @@
     {
       "name": "gov2020",
       "title": null,
-      "bytes": 821846805331,
-      "files": 598,
+      "bytes": 821846805184,
+      "files": 554,
       "domains": 33,
       "dir": "webcollect2020/gov2020/"
     },
     {
       "name": "gov2018",
       "title": null,
-      "bytes": 795626699777,
-      "files": 5707,
+      "bytes": 795626698150,
+      "files": 5167,
       "domains": 253,
       "dir": "webcollect2018/gov2018/"
     },
