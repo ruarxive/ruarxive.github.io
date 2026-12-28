@@ -62,9 +62,9 @@
   ],
   "catalog": {
     "url": "https://github.com/ruarxive/ruarxive-db",
-    "collections": 89,
-    "records": 2641,
-    "uncatalogued": 117
+    "collections": 97,
+    "records": 2754,
+    "uncatalogued": 109
   },
   "totals": {
     "bytes": 14536865523227,
