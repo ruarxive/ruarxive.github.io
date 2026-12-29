@@ -15,8 +15,8 @@ last_update:
 ## Типичные сценарии
 
 - **Хочу посмотреть сайт, который уже не работает** — откройте [Как открыть WARC](/kb/users/open-warc).
-- **Ищу конкретный сайт или раздел** — начните с таблицы сохранённых проектов:
-  [preserved-projects-table](/kb/preserved-projects-table).
+- **Ищу конкретный сайт или раздел** — начните с поиска
+  в [базе архивов](https://db.ruarxive.org/).
 - **Нужно достать из архива отдельную страницу или список URL** —
   [«Вскрытие» WARC](/kb/users/inspect-warc).
 - **Архив очень большой (десятки и сотни ГБ)** — [Работа с большими WARC-файлами](/kb/users/large-warc).
@@ -42,10 +42,10 @@ last_update:
 
 ## Где искать архивы
 
-1. **[Таблица сохранённых проектов](/kb/preserved-projects-table)** — основной каталог.
+1. **[База архивов](https://db.ruarxive.org/)** — основной каталог: поиск по адресу и названию, коллекции, ссылки на файлы.
 2. **Хаб открытых данных** [hubofdata.ru](http://hubofdata.ru/) — структурированные наборы данных.
 3. **[Internet Archive](https://archive.org/details/@ruarxive)** — копия части коллекции.
-4. **[Хранилище файлов](https://cdn.ruarxive.org/public/)** — большие файлы для скачивания; полный перечень — в [allarchives.csv](https://cdn.ruarxive.org/public/allarchives.csv).
+4. **[Реестр allarchives.csv](https://cdn.ruarxive.org/public/allarchives.csv)** — перечень файлов хранилища на 12.12.2023. Более новые списки — [в базе архивов](https://db.ruarxive.org/data/).
 
 ## Подробнее
 

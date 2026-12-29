@@ -200,6 +200,10 @@ const config = {
                 label: 'База знаний',
                 to: '/kb/intro',
               },
+              {
+                label: 'База архивов',
+                href: 'https://db.ruarxive.org',
+              },
             ],
           },
           {

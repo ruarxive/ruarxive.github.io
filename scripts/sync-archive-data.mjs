@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Copies the website export of ruarxive-db (data/datasets/site/, schema: docs/SITE_EXPORT.md there)
-// into the site.
+// Copies the archive statistics of ruarxive-db (data/datasets/site/v2/, schema: docs/SITE_EXPORT.md there)
+// into the site. The search and the lists of files are on db.ruarxive.org.
 //
 // Usage:
 //   node scripts/sync-archive-data.mjs             # local clone at ../ruarxive-db
@@ -9,22 +9,20 @@
 //   node scripts/sync-archive-data.mjs --remote --ref SHA
 //     a specific commit; raw.githubusercontent.com caches branch heads for several minutes
 //
-// Outputs (both are committed):
-//   src/data/archive-stats.json       summary.json with only the largest collections
-//   static/data/archive-domains.json  resources.json as is
+// Output (committed): src/data/archive-stats.json, summary.json with only the largest collections
 
 import fs from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const SCHEMA_VERSION = 1;
+const SCHEMA_VERSION = 2;
+const EXPORT_DIR = 'data/datasets/site/v2';
 const REMOTE_BASE = 'https://raw.githubusercontent.com/ruarxive/ruarxive-db';
 const TOP_COLLECTIONS = 10;
 
 const siteDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const statsPath = path.join(siteDir, 'src/data/archive-stats.json');
-const domainsPath = path.join(siteDir, 'static/data/archive-domains.json');
 
 function parseArgs(argv) {
   const args = { db: null, remote: false, ref: 'main' };
@@ -39,12 +37,12 @@ function parseArgs(argv) {
 
 async function readExportFile(args, name) {
   if (args.remote) {
-    const url = `${REMOTE_BASE}/${args.ref}/data/datasets/site/${name}`;
+    const url = `${REMOTE_BASE}/${args.ref}/${EXPORT_DIR}/${name}`;
     const res = await fetch(url);
     if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
     return res.text();
   }
-  const file = path.join(args.db, 'data/datasets/site', name);
+  const file = path.join(args.db, EXPORT_DIR, name);
   if (!existsSync(file)) {
     throw new Error(`${file} not found: run "python3 site_export.py" in ruarxive-db or use --remote`);
   }
@@ -62,21 +60,17 @@ function parseExport(text, name) {
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const summary = parseExport(await readExportFile(args, 'summary.json'), 'summary.json');
-  const resourcesText = await readExportFile(args, 'resources.json');
-  parseExport(resourcesText, 'resources.json');
 
   const { collections, ...rest } = summary;
   const stats = { ...rest, topCollections: collections.slice(0, TOP_COLLECTIONS) };
 
   await fs.mkdir(path.dirname(statsPath), { recursive: true });
-  await fs.mkdir(path.dirname(domainsPath), { recursive: true });
   await fs.writeFile(statsPath, JSON.stringify(stats, null, 2) + '\n');
-  await fs.writeFile(domainsPath, resourcesText);
 
   const { totals } = summary;
   console.log(
     `ruarxive-db export of ${summary.generatedAt} (${args.remote ? `GitHub, ${args.ref}` : args.db}): ` +
-      `${(totals.bytes / 1e12).toFixed(2)} TB, ${totals.files} files, ${totals.domains} resources, ` +
+      `${(totals.bytes / 1e12).toFixed(2)} TB, ${totals.files} files, ${totals.resources} resources, ` +
       `${totals.collections} collections`,
   );
 }

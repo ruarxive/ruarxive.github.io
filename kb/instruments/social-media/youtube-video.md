@@ -148,7 +148,7 @@ yt-dlp --wait-for-video 60 --live-from-start "https://www.youtube.com/watch?v=VI
 
 ## YouTube в практике Ruarxive
 
-В хранилище Ruarxive, в [`OGDHub/youtube/raw`](https://cdn.ruarxive.org/public/OGDHub/youtube/raw/), лежат mp4 четырёх каналов госорганов, собранные в 2013 году: Счётной палаты, МЧС, Банка России и Кремля, вместе 14,8 ГБ. Подробнее — в разделе [Сохранённые государственные ресурсы](/kb/projects/preserved-government).
+В хранилище Ruarxive, в папке [`OGDHub/youtube`](https://db.ruarxive.org/folders/OGDHub/youtube/), лежат mp4 четырёх каналов госорганов, собранные в 2013 году: Счётной палаты, МЧС, Банка России и Кремля, вместе 14,8 ГБ. Подробнее — в разделе [Сохранённые государственные ресурсы](/kb/projects/preserved-government).
 
 ## Право
 

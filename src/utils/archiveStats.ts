@@ -1,8 +1,12 @@
 import stats from '@site/src/data/archive-stats.json';
 
+export const DB_URL = 'https://db.ruarxive.org';
+
 const SOURCE_LABELS: Record<string, string> = {
   snapshot: 'Снимок хранилища в ruarxive-db',
   registry: 'Реестр allarchives.csv',
+  catalog: 'Записи каталога о файлах, которых нет в списках,',
+  cdn: 'Обход хранилища',
 };
 
 export function sourceLabel(kind: string): string {

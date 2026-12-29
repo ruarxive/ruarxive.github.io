@@ -37,8 +37,8 @@ last_update:
 
 | Коллекция | Файлов | Всего | Из них WARC | Из них ZIP и 7z | Даты файлов |
 |---|---:|---:|---:|---:|---|
-| [`media2022`](https://cdn.ruarxive.org/public/webcollect2022/media2022/) | 98 | 343,3 ГБ | 19 файлов, 241,1 ГБ | 7 файлов, 91,0 ГБ | 05.03.2022–14.11.2022 |
-| [`novayagazeta2022`](https://cdn.ruarxive.org/public/webcollect2022/novayagazeta2022/) | 73 | 21,5 ГБ | 24 файла, 1,04 ГБ | 1 файл, 20,3 ГБ | 03.03.2022–08.04.2022 |
+| [`media2022`](https://db.ruarxive.org/collections/media2022/) | 98 | 343,3 ГБ | 19 файлов, 241,1 ГБ | 7 файлов, 91,0 ГБ | 05.03.2022–14.11.2022 |
+| [`novayagazeta2022`](https://db.ruarxive.org/collections/novayagazeta2022/) | 73 | 21,5 ГБ | 24 файла, 1,04 ГБ | 1 файл, 20,3 ГБ | 03.03.2022–08.04.2022 |
 | `media` (2013–2020) | 124 | 57,4 ГБ | 15 файлов, 46,6 ГБ | 2 файла, 6,8 ГБ | 06.11.2013–11.12.2020 |
 
 У `media2022` ещё 4,5 ГБ журналов, 6,3 ГБ баз обхода и 424 МБ CDX. Готовый WARC novayagazeta.ru лежит в `media2022`, а не в `novayagazeta2022`: в папке 2022 года осталась первая, короткая попытка и спецпроекты. Семь ZIP в `media2022` — шесть выгрузок Telegram и HTML-копия «Эха Москвы».
@@ -56,7 +56,7 @@ last_update:
 
 ### Спецпроекты
 
-WARC от 03–04.03.2022, каталог [`novayagazeta2022`](https://cdn.ruarxive.org/public/webcollect2022/novayagazeta2022/). Название — текст `<title>` страницы проекта в этом WARC (для `spec.novayagazeta.ru` заголовок главной — «Новая газета», а страницы проекта называются «Москвичи»).
+WARC от 03–04.03.2022, коллекция [`novayagazeta2022`](https://db.ruarxive.org/collections/novayagazeta2022/). Название — текст `<title>` страницы проекта в этом WARC (для `spec.novayagazeta.ru` заголовок главной — «Новая газета», а страницы проекта называются «Москвичи»).
 
 Похожий объём около 15–18 МБ у многих строк — это законченные короткие обходы, а не один и тот же оборванный шаблон. Журналы 3 марта доходят до FINISHED за одну-две минуты: десятки ответов HTML и файлы оформления на 15–28 МиБ. Крупнее остальных три проекта:
 
@@ -124,13 +124,13 @@ WARC от 03–04.03.2022, каталог [`novayagazeta2022`](https://cdn.ruarx
 | «Частный корреспондент» (chaskor.ru) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/chaskor.ru/chaskor.ru.warc.gz) | 5,7 ГБ | 27.03.2022 | краткая недоступность сайта ([#26](https://t.me/ruarxive/26)) |
 | holod.media | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/holod.media/holod.media.warc.gz) | 3,3 ГБ | 11.04.2022 | карточка помечена «не собран», основание — блокировка Роскомнадзора; файл в реестре есть |
 | ItsMyCity (itsmycity.ru) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/itsmycity.ru/itsmycity.ru.warc.gz) | 661 МБ | 05.03.2022 | карточка: реестр иностранных агентов. Отдельного поста в канале нет |
-| forbes.ru | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/forbes.ru/forbes.ru.warc.gz) | 483 МБ | 01.06.2022 | отдельной карточки и поста в канале нет |
+| forbes.ru | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/forbes.ru/forbes.ru.warc.gz) | 483 МБ | 01.06.2022 | карточка заведена по списку файлов, поста в канале нет |
 | Полигон (poligon.media) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/poligon.media/poligon.media.warc.gz) | 396 МБ | 26.03.2022 | карточка: реестр иностранных агентов |
 | DOXA (news.doxajournal.ru) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/news.doxajournal.ru/news.doxajournal.ru.warc.gz) | 113 МБ | 14.03.2022 | копия к 17.03 ([#18](https://t.me/ruarxive/18)), в списке сохранённых 23.03 ([#23](https://t.me/ruarxive/23)) |
 | «Агентура» (agentura.ru) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/agentura.ru/agentura.ru.warc.gz) | 85 МБ | 20.03.2022 | в списке сохранённых 23.03 ([#23](https://t.me/ruarxive/23)); карточка: реестр иностранных агентов |
 | ВОС (w-o-s.ru) | [WARC](https://cdn.ruarxive.org/public/webcollect2022/media2022/w-o-s.ru/w-o-s.ru.warc.gz) | 75 МБ | 05.03.2022 | карточка: проект закрыт в 2016 году |
 
-Каталог файлов: [`media2022`](https://cdn.ruarxive.org/public/webcollect2022/media2022/).
+Все файлы — на странице коллекции [`media2022`](https://db.ruarxive.org/collections/media2022/).
 
 ### Чем закончился обход
 
@@ -143,7 +143,7 @@ WARC от 03–04.03.2022, каталог [`novayagazeta2022`](https://cdn.ruarx
 | holod.media | не собран | 11.04.2022 08:41, FINISHED. Последняя сессия в журнале — 2 402 файла и 282,0 МиБ за 50 минут. CDX по всему файлу длиннее, см. ниже |
 | The Bell | собирается | 08.04.2022 08:17, принудительная остановка. В конце журнала путь, в который подставлен алфавит base64 |
 | Wonderzine | собирается | 12.04.2022 15:42, принудительная остановка |
-| forbes.ru | карточки нет | 01.06.2022 07:01, принудительная остановка |
+| forbes.ru | собран | 01.06.2022 07:01, принудительная остановка |
 | Regnum | собран | журнал открывает `regnum.ru.warc.gz` 05.11.2022 в 07:02 и обрывается 13.11.2022 в 19:21 |
 | Росбалт | собран | принудительная остановка 13.11.2022 в 19:21, в ту же минуту, что и Regnum |
 | «Агентура» | собран | 20.03.2022, FINISHED за 50 минут: 1 789 файлов, 105,9 МиБ. Ответов 200 — 1 789, из них HTML 557; ответов 404 — 1 147 |
@@ -186,19 +186,19 @@ WARC от 03–04.03.2022, каталог [`novayagazeta2022`](https://cdn.ruarx
 | «Важные истории» (istories.media) | [ZIP](https://cdn.ruarxive.org/public/webcollect2022/media2022/istories.media_telegram/istories_media_telegram_2022-03-05.zip) | 1,9 ГБ | 05.03.2022 |
 | «Дождь» (только сообщения) | [ZIP](https://cdn.ruarxive.org/public/webcollect2022/media2022/tvrain_ru_telegram_msg/tvrain.ru_telegram_msg-2022-03-08.zip) | 9,2 МБ | 08.03.2022 |
 
-«Дождь» и «Важные истории» — нежелательные организации, см. предупреждение в начале страницы. Вещание «Дождя» в РФ прекращено в начале марта 2022 года. WARC сайта tvrain.ru в реестре от 12.12.2023 нет: сохранены только выгрузки Telegram. Карточка полной выгрузки в каталоге не заведена; карточка выгрузки сообщений указывает блокировку Роскомнадзора.
+«Дождь» и «Важные истории» — нежелательные организации, см. предупреждение в начале страницы. Вещание «Дождя» в РФ прекращено в начале марта 2022 года. WARC сайта tvrain.ru в реестре от 12.12.2023 нет: сохранены только выгрузки Telegram. Карточка выгрузки сообщений указывает блокировку Роскомнадзора; [карточка полной выгрузки](https://db.ruarxive.org/records/tvrain-ru-telegram-20220329/) заведена по списку файлов и причину не называет.
 
-Карточка канала ТВ2 («Новости Томска и Сибири») помечена «собран» 08.03.2022: редакция анонсировала удаление канала. Ссылка в карточке ведёт в каталог [`webcollect2023/media/tv2news1-telegram/`](https://cdn.ruarxive.org/public/webcollect2023/media/tv2news1-telegram/). В реестре от 12.12.2023 этого архива нет.
+[Карточка](https://db.ruarxive.org/records/t-me-3/) канала ТВ2 («Новости Томска и Сибири») помечена «собран» 08.03.2022: редакция анонсировала удаление канала. Ссылка в карточке ведёт в каталог `webcollect2023/media/tv2news1-telegram/`. В реестре от 12.12.2023 этого архива нет.
 
 ## Коллекция `media`, 2013–2020
 
-В каталоге коллекции за эти годы пять карточек: rusplt.ru, old.kronvestnik.ru, inrussia.com, russlife.ru и lysova.love. В тех же папках `webcollect/media`, `webcollect2017/media`, `webcollect2018/media` и `webcollect2020/media` лежат ещё ulgrad.ru, magazines.russ.ru, rusrep.ru и vedomosti.ru. Индекс хранилища относит их к коллекции `media`. С декабря 2026 года в ней есть и папка `webcollect2024/media` с сайтами sobesednik.ru и polit.ru; в таблицу ниже они не входят. Дата в имени папки вида `домен-ГГГГ-ММ-ДД-хеш` — дата обхода; дата файла в реестре может быть датой выкладки.
+В каталоге коллекции за эти годы десять карточек: rusplt.ru, old.kronvestnik.ru, inrussia.com, russlife.ru, lysova.love, ulgrad.ru, magazines.russ.ru, rusrep.ru, vedomosti.ru и novosti-kosmonavtiki.ru (2,4 ГБ, папка `webcollect2018/space`, в таблице ниже его нет). С декабря 2026 года в ней есть и папка `webcollect2024/media` с сайтами sobesednik.ru и polit.ru; в таблицу ниже они не входят. Дата в имени папки вида `домен-ГГГГ-ММ-ДД-хеш` — дата обхода; дата файла в реестре может быть датой выкладки.
 
 | Сайт | Файл | Объём | Когда собрано |
 |---|---|---:|---|
 | rusplt.ru | [WARC](https://cdn.ruarxive.org/public/webcollect/media/rusplt.ru/rusplt.ru.warc) и [7z](https://cdn.ruarxive.org/public/webcollect/media/rusplt.ru/rusplt.ru.7z) | 22,0 ГБ и 6,8 ГБ | файлы 07.12.2014 и 15.12.2014 |
-| ulgrad.ru | [каталог обхода](https://cdn.ruarxive.org/public/webcollect2018/media/ulgrad.ru-2018-10-01-0eb7e2f5/) | 8,3 ГБ WARC в двух частях | обход 01.10.2018, файлы в реестре от 16.01.2020 |
-| magazines.russ.ru | [каталог обхода](https://cdn.ruarxive.org/public/webcollect2018/media/magazines.russ.ru-2018-10-01-eef00348/) | 5,6 ГБ WARC в двух частях | обход 01.10.2018, файлы в реестре от 16.01.2020 |
+| ulgrad.ru | [WARC, часть 1](https://cdn.ruarxive.org/public/webcollect2018/media/ulgrad.ru-2018-10-01-0eb7e2f5/ulgrad.ru-2018-10-01-0eb7e2f5-00000.warc.gz) и [часть 2](https://cdn.ruarxive.org/public/webcollect2018/media/ulgrad.ru-2018-10-01-0eb7e2f5/ulgrad.ru-2018-10-01-0eb7e2f5-00001.warc.gz) | 8,3 ГБ WARC в двух частях | обход 01.10.2018, файлы в реестре от 16.01.2020 |
+| magazines.russ.ru | [WARC, часть 1](https://cdn.ruarxive.org/public/webcollect2018/media/magazines.russ.ru-2018-10-01-eef00348/magazines.russ.ru-2018-10-01-eef00348-00000.warc.gz) и [часть 2](https://cdn.ruarxive.org/public/webcollect2018/media/magazines.russ.ru-2018-10-01-eef00348/magazines.russ.ru-2018-10-01-eef00348-00001.warc.gz) | 5,6 ГБ WARC в двух частях | обход 01.10.2018, файлы в реестре от 16.01.2020 |
 | rusrep.ru | [WARC](https://cdn.ruarxive.org/public/webcollect2020/media/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e/rusrep.ru-suget_dnya-2020-04-12-e78a4a1e-00000.warc.gz) | 4,3 ГБ | 12–13.04.2020 |
 | old.kronvestnik.ru | [WARC.xz](https://cdn.ruarxive.org/public/webcollect/media/old.kronvestnik.ru/old.kronvestnik.ru.warc.xz) | 4,1 ГБ | 04–06.11.2013 |
 | vedomosti.ru | [WARC](https://cdn.ruarxive.org/public/webcollect2020/media/vedomosti.ru/vedomosti.ru.warc.gz) | 1,15 ГБ | файл 13.04.2020 |
@@ -221,12 +221,12 @@ WARC от 03–04.03.2022, каталог [`novayagazeta2022`](https://cdn.ruarx
 
 ## Чего в реестре от 12.12.2023 нет
 
-- **polit.ru.** 14.04.2024 Роскомнадзор заблокировал издание, и Ruarxive начал архивацию ([#125](https://t.me/ruarxive/125)). По снимку хранилища от 28.12.2026, копия лежит в [webcollect2024/media](https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/): 25 файлов, 1,44 ГБ, из них [WARC](https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/polit.ru-2024-04-13-a67c7ca3-00000.warc.gz) — 1,21 ГБ. Обход wpull начат 13.04.2024 и остановлен 14.04.2024. В CDX 77 131 запись, почти все на polit.ru. Копия неполная: под конец сайт перестал отвечать (`Connect timed out`), и обход прерван с кодом 1.
-- **sobesednik.ru.** Копия в [webcollect2024/media](https://cdn.ruarxive.org/public/webcollect2024/media/sobesednik.ru/): 4 файла, 21,9 ГБ, из них [WARC](https://cdn.ruarxive.org/public/webcollect2024/media/sobesednik.ru/sobesednik.ru.warc.gz) — 20,5 ГБ. Обход шёл 22–29.02.2024 и прерван до завершения.
+- **polit.ru.** 14.04.2024 Роскомнадзор заблокировал издание, и Ruarxive начал архивацию ([#125](https://t.me/ruarxive/125)). По снимку хранилища от 28.12.2026, [копия](https://db.ruarxive.org/records/polit-ru-2024-04-13-a67c7ca3/) лежит в коллекции `media`: 25 файлов, 1,44 ГБ, из них [WARC](https://cdn.ruarxive.org/public/webcollect2024/media/polit.ru-2024-04-13-a67c7ca3/polit.ru-2024-04-13-a67c7ca3-00000.warc.gz) — 1,21 ГБ. Обход wpull начат 13.04.2024 и остановлен 14.04.2024. В CDX 77 131 запись, почти все на polit.ru. Копия неполная: под конец сайт перестал отвечать (`Connect timed out`), и обход прерван с кодом 1.
+- **sobesednik.ru.** [Копия](https://db.ruarxive.org/records/sobesednik-ru/) лежит в коллекции `media`: 4 файла, 21,9 ГБ, из них [WARC](https://cdn.ruarxive.org/public/webcollect2024/media/sobesednik.ru/sobesednik.ru.warc.gz) — 20,5 ГБ. Обход шёл 22–29.02.2024 и прерван до завершения.
 - **znak.com.** Сайт закрылся одномоментно в марте 2022 года ([#5](https://t.me/ruarxive/5), [#81](https://t.me/ruarxive/81)). В реестре файла нет.
 - **discours.io** и **the-village.ru.** Карточки есть, статус «не собран», основание — блокировка Роскомнадзора. WARC в реестре нет.
 
-Кампании, у которых в канале есть повод и нет файла в этом реестре, не стоит описывать как готовый архив. Актуальная проверка — [поиск на главной](/#search), не CSV 2023 года: папок `webcollect2024` и `webcollect2025` в нём нет. У REGNUM на 3 ноября 2022 года своей копии не было: содержание сайта уже исчезло, восстановление собирались делать из кэша поисковых систем ([#81](https://t.me/ruarxive/81)). «Бумага», Colta, The Insider, DOXA и «Агентура» в постах марта 2022 года названы среди сохранённых сайтов кампании; их карточки ищут в [таблице плана](/kb/preserved-projects-table), а не в этом списке пробелов.
+Кампании, у которых в канале есть повод и нет файла в этом реестре, не стоит описывать как готовый архив. Актуальная проверка — [поиск в базе архивов](https://db.ruarxive.org/), не CSV 2023 года: папок `webcollect2024` и `webcollect2025` в нём нет. У REGNUM на 3 ноября 2022 года своей копии не было: содержание сайта уже исчезло, восстановление собирались делать из кэша поисковых систем ([#81](https://t.me/ruarxive/81)). «Бумага», Colta, The Insider, DOXA и «Агентура» в постах марта 2022 года названы среди сохранённых сайтов кампании; их карточки ищут в [таблице плана](/kb/preserved-projects-table), а не в этом списке пробелов.
 
 ## Как собирались архивы
 

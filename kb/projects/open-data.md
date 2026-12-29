@@ -23,7 +23,7 @@ keywords: [открытые данные, data.gov.ru, dataportals]
 
 ## Папка `dataportals` в хранилище
 
-В снимке хранилища папка [dataportals](https://cdn.ruarxive.org/public/dataportals/) — 38 ресурсов и 47,6 ГБ. Это не дословная копия фразы «37 сайтов, 43 ГБ»: снимок каталога и пост от 20 мая 2022 года считались в разное время. Крупнейшие в этом снимке:
+В снимке хранилища папка [dataportals](https://db.ruarxive.org/collections/dataportals/) — 38 ресурсов и 47,6 ГБ. Это не дословная копия фразы «37 сайтов, 43 ГБ»: снимок каталога и пост от 20 мая 2022 года считались в разное время. Крупнейшие в этом снимке:
 
 | Портал | Объём | Папка | Дата файла |
 |---|---:|---|---|
@@ -36,12 +36,12 @@ keywords: [открытые данные, data.gov.ru, dataportals]
 
 Более ранние копии тех же порталов лежат в других местах. Полный перечень — в разделе «Порталы открытых данных в индексе» страницы [«Консервированное государство»](/kb/projects/preserved-government):
 
-- [webcollect/data](https://cdn.ruarxive.org/public/webcollect/data/) — data.mos.ru, 16,1 ГБ (07.10–30.11.2014), и data.gov.ru, 0,88 ГБ;
+- коллекция [data](https://db.ruarxive.org/collections/data/) — data.mos.ru, 16,1 ГБ (07.10–30.11.2014), и data.gov.ru, 0,88 ГБ;
 - data.gov.ru в коллекции `gov` — 58,4 ГБ, веб-архив 21.02–28.04.2017;
-- [datacollect/opendata.mkrf.ru/packages](https://cdn.ruarxive.org/public/datacollect/opendata.mkrf.ru/packages/) — 15,9 ГБ, дата файла 25.06.2021;
-- [datacollect/fedstat.ru/dump_20130805](https://cdn.ruarxive.org/public/datacollect/fedstat.ru/dump_20130805/) — 6,8 ГБ, дата файла 05.08.2013.
+- [datacollect/opendata.mkrf.ru](https://db.ruarxive.org/folders/datacollect/opendata.mkrf.ru/), подпапка `packages` — 15,9 ГБ, дата файла 25.06.2021;
+- [datacollect/fedstat.ru](https://db.ruarxive.org/folders/datacollect/fedstat.ru/), дамп `dump_20130805` — 6,8 ГБ, дата файла 05.08.2013.
 
-Более поздние копии — в [webcollect2024/opendata](https://cdn.ruarxive.org/public/webcollect2024/opendata/): 8 порталов, 7,3 ГБ, 28.03.2024. Захват opendata.rkomi.ru пустой: сервер не ответил.
+Более поздние копии — в коллекции [opendata](https://db.ruarxive.org/collections/opendata/): 8 порталов, 7,3 ГБ, 28.03.2024. Захват opendata.rkomi.ru пустой: сервер не ответил.
 
 ## Что эта кампания не закрывает
 

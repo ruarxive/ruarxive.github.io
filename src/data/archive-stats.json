@@ -1,6 +1,7 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "generatedAt": "2026-12-28",
+  "publicPrefix": "https://cdn.ruarxive.org/public/",
   "sources": [
     {
       "kind": "snapshot",
@@ -67,6 +68,19 @@
       "files": 11534,
       "bytes": 5814503027013,
       "skippedRows": 18
+    },
+    {
+      "kind": "catalog",
+      "file": "data/records",
+      "url": "https://github.com/ruarxive/ruarxive-db",
+      "date": "2026-12-28",
+      "dirs": [
+        "dataportals",
+        "webcollect2022"
+      ],
+      "files": 14,
+      "bytes": 186542173366,
+      "skippedRows": 0
     }
   ],
   "unknownDirs": [],
@@ -74,13 +88,15 @@
     "url": "https://github.com/ruarxive/ruarxive-db",
     "collections": 115,
     "records": 3546,
+    "files": 73681,
+    "bytes": 14615273167383,
     "uncatalogued": 3
   },
   "totals": {
-    "bytes": 14503336380727,
-    "files": 123298,
-    "domains": 3453,
-    "collections": 191
+    "bytes": 14689878554093,
+    "files": 123312,
+    "resources": 3454,
+    "collections": 111
   },
   "byYear": [
     {
@@ -155,8 +171,8 @@
     },
     {
       "year": "2022",
-      "bytes": 981134858291,
-      "files": 1669
+      "bytes": 1167371643560,
+      "files": 1672
     },
     {
       "year": "2023",
@@ -170,122 +186,200 @@
     },
     {
       "year": "2025",
-      "bytes": 385843647147,
-      "files": 2473
+      "bytes": 386149035244,
+      "files": 2484
     }
   ],
-  "formats": [
+  "kinds": [
+    {
+      "key": "service",
+      "label": "Служебные файлы краулера",
+      "bytes": 17849304061,
+      "files": 27823
+    },
+    {
+      "key": "log",
+      "label": "Журналы сбора",
+      "bytes": 323103563029,
+      "files": 5226
+    },
     {
       "key": "warc",
       "label": "WARC",
-      "bytes": 11582706358441
-    },
-    {
-      "key": "db",
-      "label": "Базы данных",
-      "bytes": 925628684089
+      "bytes": 11767707996881,
+      "files": 4459
     },
     {
       "key": "index",
       "label": "Индексы CDX",
-      "bytes": 47324782502
+      "bytes": 47324782502,
+      "files": 3170
     },
     {
-      "key": "log",
-      "label": "Логи сбора",
-      "bytes": 316989961011
+      "key": "crawl-db",
+      "label": "Базы краулеров",
+      "bytes": 917182385152,
+      "files": 2377
     },
     {
-      "key": "packed",
+      "key": "data",
+      "label": "Данные",
+      "bytes": 25734132962,
+      "files": 19334
+    },
+    {
+      "key": "document",
+      "label": "Документы",
+      "bytes": 1345738670,
+      "files": 3719
+    },
+    {
+      "key": "media",
+      "label": "Аудио, видео, изображения",
+      "bytes": 14792965425,
+      "files": 335
+    },
+    {
+      "key": "archive",
       "label": "Архивы (7z, xz, zip и др.)",
-      "bytes": 1294171242223
+      "bytes": 1497739809358,
+      "files": 9382
     },
     {
       "key": "other",
       "label": "Прочее",
-      "bytes": 336515352461
+      "bytes": 77097876053,
+      "files": 47487
     }
   ],
   "topCollections": [
     {
-      "name": "gov",
+      "id": "gov",
       "title": "Государственные сайты",
-      "bytes": 2559466445839,
+      "catalogued": true,
+      "folders": [
+        "webarchive/gov/",
+        "webcollect/gov/",
+        "webcollect2017/gov/",
+        "webcollect2023/gov/"
+      ],
       "files": 7154,
-      "domains": 196,
-      "dir": ""
+      "bytes": 2559466445839,
+      "resources": 196,
+      "records": 205
     },
     {
-      "name": "deathwatch",
+      "id": "deathwatch",
       "title": "Мониторинг закрытия сайтов",
-      "bytes": 1749621558878,
-      "files": 71,
-      "domains": 9,
-      "dir": ""
+      "catalogued": true,
+      "folders": [
+        "webcollect2022/deathwatch/",
+        "webcollect2023/deathwatch/",
+        "webcollect2024/deathwatch/"
+      ],
+      "files": 58,
+      "bytes": 1744492302547,
+      "resources": 7,
+      "records": 7
     },
     {
-      "name": "moscowgov",
+      "id": "moscowgov",
       "title": "Сайты правительства Москвы",
-      "bytes": 1051305639500,
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/moscowgov/"
+      ],
       "files": 4019,
-      "domains": 183,
-      "dir": "webcollect2017/moscowgov/"
+      "bytes": 1051305639500,
+      "resources": 183,
+      "records": 184
     },
     {
-      "name": "gov2020",
+      "id": "gov2020",
       "title": "Государственные сайты, 2020",
-      "bytes": 821846805184,
+      "catalogued": true,
+      "folders": [
+        "webcollect2020/gov2020/"
+      ],
       "files": 554,
-      "domains": 33,
-      "dir": "webcollect2020/gov2020/"
+      "bytes": 821846805184,
+      "resources": 33,
+      "records": 33
     },
     {
-      "name": "gov2018",
+      "id": "gov2018",
       "title": "Государственные сайты, 2018",
-      "bytes": 795626698150,
+      "catalogued": true,
+      "folders": [
+        "webcollect2018/gov2018/"
+      ],
       "files": 5167,
-      "domains": 253,
-      "dir": "webcollect2018/gov2018/"
+      "bytes": 795626698150,
+      "resources": 253,
+      "records": 141
     },
     {
-      "name": "mvd",
+      "id": "mvd",
       "title": "МВД",
-      "bytes": 631628961126,
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/mvd/"
+      ],
       "files": 306,
-      "domains": 9,
-      "dir": "webcollect2017/mvd/"
+      "bytes": 631628961126,
+      "resources": 9,
+      "records": 9
     },
     {
-      "name": "ikmo",
+      "id": "ikmo",
       "title": "Избирательные комиссии муниципальных образований, 2023",
-      "bytes": 581849475042,
-      "files": 113,
-      "domains": 19,
-      "dir": "webcollect2023/ikmo/"
+      "catalogued": true,
+      "folders": [
+        "webcollect2023/ikmo/",
+        "webcollect2023/ikmo_done/"
+      ],
+      "files": 117,
+      "bytes": 582911146607,
+      "resources": 19,
+      "records": 26
     },
     {
-      "name": "ras",
+      "id": "ras",
       "title": "Российская академия наук",
-      "bytes": 396389570004,
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/ras/"
+      ],
       "files": 698,
-      "domains": 32,
-      "dir": "webcollect2017/ras/"
+      "bytes": 396389570004,
+      "resources": 32,
+      "records": 32
     },
     {
-      "name": "kremlin",
+      "id": "kremlin",
       "title": "Администрация Президента РФ",
-      "bytes": 383917902183,
+      "catalogued": true,
+      "folders": [
+        "webcollect2017/kremlin/"
+      ],
       "files": 236,
-      "domains": 9,
-      "dir": "webcollect2017/kremlin/"
+      "bytes": 383917902183,
+      "resources": 9,
+      "records": 8
     },
     {
-      "name": "duma",
+      "id": "duma",
       "title": "Государственная Дума",
-      "bytes": 365802493470,
+      "catalogued": true,
+      "folders": [
+        "OGDHub/duma/",
+        "webcollect2017/duma/",
+        "webcollect2022/duma/"
+      ],
       "files": 1116,
-      "domains": 61,
-      "dir": ""
+      "bytes": 365802493470,
+      "resources": 61,
+      "records": 82
     }
   ]
 }

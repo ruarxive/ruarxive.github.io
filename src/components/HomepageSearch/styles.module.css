@@ -16,11 +16,15 @@
 }
 
 .form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   max-width: 760px;
 }
 
 .input {
-  width: 100%;
+  flex: 1 1 260px;
+  min-width: 0;
   padding: 0.9rem 1.1rem;
   font-size: 1.1rem;
   border: 2px solid var(--ifm-color-emphasis-300);
@@ -38,35 +42,9 @@
   border-color: var(--ifm-color-primary);
 }
 
-.output {
+.note {
   max-width: 760px;
   margin-top: 1rem;
-}
-
-.results {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 1rem;
-}
-
-.result {
-  padding: 0.75rem 0;
-  border-bottom: 1px solid var(--ifm-color-emphasis-200);
-}
-
-.resultDomain {
-  font-weight: 700;
-  font-size: 1.05rem;
-}
-
-.resultCollections {
-  margin: 0.25rem 0 0;
-  padding-left: 1.1rem;
-  font-size: 0.95rem;
-  color: var(--ifm-color-emphasis-800);
-}
-
-.note {
   font-size: 0.95rem;
   color: var(--ifm-color-emphasis-700);
 }

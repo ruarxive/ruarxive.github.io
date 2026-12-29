@@ -1,7 +1,7 @@
 name: Sync archive data
 
 # Updates the homepage archive statistics from the website export of ruarxive-db
-# (data/datasets/site/). ruarxive-db sends `ruarxive-db-updated` with the commit SHA
+# (data/datasets/site/v2/). ruarxive-db sends `ruarxive-db-updated` with the commit SHA
 # after its export changes; the workflow can also be started manually.
 
 on:
@@ -43,14 +43,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REF: ${{ github.event.client_payload.sha || inputs.ref || 'main' }}
         run: |
-          files="src/data/archive-stats.json static/data/archive-domains.json"
-          if git diff --quiet -- $files; then
+          file=src/data/archive-stats.json
+          if git diff --quiet -- "$file"; then
             echo "Archive data unchanged"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add $files
+          git add "$file"
           git commit -m "data: обновить статистику архива из ruarxive-db ($REF)"
           git push
           gh workflow run deploy.yml --ref "$GITHUB_REF_NAME"
