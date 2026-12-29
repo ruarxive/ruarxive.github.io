@@ -24,9 +24,7 @@ description: "Лекция курса по цифровой архивации: 
   type="application/pdf"
   style={{border: '1px solid #ccc', borderRadius: '4px'}}
   title="Презентация: DH.1. Введение в цифровую архивацию"
->
-  <p>Ваш браузер не поддерживает отображение PDF. <a href="/files/course/DH.1.%20%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D1%83%D1%8E%20%D0%B0%D1%80%D1%85%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8E.pdf">Скачайте презентацию</a> для просмотра.</p>
-</iframe>
+/>
 
 ## Содержание курса
 

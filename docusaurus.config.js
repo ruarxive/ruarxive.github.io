@@ -252,6 +252,8 @@ const config = {
     },
   },
 
+  // No spaces or line breaks around it.appHtml: React expects an element there and, when it finds text,
+  // reports errors #418 and #423 and renders the whole page again.
   ssrTemplate: `<!DOCTYPE html>
 <html <%~ it.htmlAttributes %>>
   <head>
@@ -284,9 +286,7 @@ const config = {
   <body <%~ it.bodyAttributes %>>
     <noscript><div><img src="https://mc.yandex.ru/watch/105842405" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <%~ it.preBodyTags %>
-    <div id="__docusaurus">
-      <%~ it.appHtml %>
-    </div>
+    <div id="__docusaurus"><%~ it.appHtml %></div>
     <% it.scripts.forEach((script) => { %>
       <script src="<%= it.baseUrl %><%= script %>"></script>
     <% }); %>
