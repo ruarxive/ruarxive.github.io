@@ -66,3 +66,8 @@
 .donateDisclaimer p:last-child{
 	margin-bottom: 0;
 }
+
+.donateError{
+	margin: .75rem 0 0;
+	color: var(--ifm-color-danger-dark);
+}

@@ -5,11 +5,42 @@ import Translate, {translate} from '@docusaurus/Translate';
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import CurrencyInput from 'react-currency-input-field';
+import {loadPaymentWidget} from '@site/src/utils/paymentWidget';
 
+type WidgetStatus = 'ready' | 'loading' | 'failed';
+
+function usePaymentWidget() {
+  const [status, setStatus] = useState<WidgetStatus>('ready');
+
+  /** Resolves to null when the widget is not available */
+  async function getWidget() {
+    setStatus('loading');
+    try {
+      const cp = await loadPaymentWidget();
+      setStatus('ready');
+      return new cp.CloudPayments();
+    } catch {
+      setStatus('failed');
+      return null;
+    }
+  }
+
+  return {status, getWidget};
+}
+
+function WidgetError({status}: {status: WidgetStatus}) {
+  if (status !== 'failed') return null;
+  return (
+    <p role="alert" className={styles.donateError}>
+      <Translate>Платёжная форма не загрузилась. Проверьте соединение и попробуйте ещё раз.</Translate>
+    </p>
+  );
+}
 
 // === Единовременная помощь
 function PaymentSingleBtn() {
 
+  const {status, getWidget} = usePaymentWidget();
   const [sum, setSum] = useState("1000");
 
   const handleChange = (value: string | undefined): void => {
@@ -25,10 +56,11 @@ function PaymentSingleBtn() {
     // }
   };
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
     // console.log(+sum);
-    const widget = new cp.CloudPayments();
+    const widget = await getWidget();
+    if (!widget) return;
     widget.pay('auth', // или 'charge'
       { //options
         publicId: 'pk_3018668db11eb861d16c3d8a73bf1', //id из личного кабинета
@@ -81,11 +113,12 @@ function PaymentSingleBtn() {
       </div>
       <div className={'row row--no-gutters'}>
         <div className={'col'}>
-          <button type="submit" className={clsx('button button--primary button--lg', styles.donateBtn)}>
+          <button type="submit" disabled={status === 'loading'} className={clsx('button button--primary button--lg', styles.donateBtn)}>
             <Translate>
               Поддержать проект
             </Translate>
           </button>
+          <WidgetError status={status} />
         </div>
       </div>
     </form>
@@ -95,6 +128,7 @@ function PaymentSingleBtn() {
 
 // === Ежемесячная помощь
 function PaymentMonthlyBtn() { 
+  const {status, getWidget} = usePaymentWidget();
   const [sum, setSum] = useState("200");
   const [email, setEmail] = useState("");
 
@@ -117,9 +151,10 @@ function PaymentMonthlyBtn() {
     // console.log(email)
   };
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
-    const widget = new cp.CloudPayments();
+    const widget = await getWidget();
+    if (!widget) return;
     widget.pay('auth', // или 'charge'
       { //options
         publicId: 'pk_3018668db11eb861d16c3d8a73bf1', //id из личного кабинета
@@ -184,7 +219,8 @@ function PaymentMonthlyBtn() {
       </div>
       <div className={'row row--no-gutters'}>
         <div className={'col'}>
-          <button type="submit" className={clsx('button button--primary button--lg', styles.donateBtn)}><Translate>Поддерживать проект ежемесячно</Translate></button>
+          <button type="submit" disabled={status === 'loading'} className={clsx('button button--primary button--lg', styles.donateBtn)}><Translate>Поддерживать проект ежемесячно</Translate></button>
+          <WidgetError status={status} />
         </div>
       </div>
     </form>
@@ -193,9 +229,14 @@ function PaymentMonthlyBtn() {
 
 
 
+// The widget is ready by the time the visitor presses the button
+const preloadWidget = () => {
+  loadPaymentWidget().catch(() => {});
+};
+
 export default function Donate(): JSX.Element {
   return (
-    <div className={styles.donateCard}>
+    <div className={styles.donateCard} onPointerEnter={preloadWidget} onFocus={preloadWidget}>
       <div className={'card padding--md'}>{/*
         <div className={'card__header'}>
           <h3>Lorem Ipsum</h3>
