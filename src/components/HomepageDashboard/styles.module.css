@@ -16,6 +16,7 @@
 }
 
 .kpis {
+  --ifm-spacing-horizontal: 0.75rem; /* the site's wide gutters leave no room for the numbers */
   margin-bottom: 1rem;
 }
 
@@ -32,6 +33,7 @@
   font-size: 2.25rem;
   font-weight: 700;
   line-height: 1.2;
+  white-space: nowrap;
   color: var(--ifm-color-primary);
 }
 
