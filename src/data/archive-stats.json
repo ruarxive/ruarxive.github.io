@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "publicPrefix": "https://cdn.ruarxive.org/public/",
   "sources": [
     {
@@ -73,7 +73,7 @@
       "kind": "catalog",
       "file": "data/records",
       "url": "https://github.com/ruarxive/ruarxive-db",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "dirs": [
         "dataportals",
         "webcollect2022"
@@ -95,6 +95,7 @@
   "totals": {
     "bytes": 14689878554093,
     "files": 123312,
+    "sites": 3339,
     "resources": 3454,
     "collections": 111
   },
