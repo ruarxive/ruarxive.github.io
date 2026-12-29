@@ -13,14 +13,14 @@ import HomepageNews from '@site/src/components/HomepageNews';
 import HomepagePaths from '@site/src/components/HomepagePaths';
 import SEO from '@site/src/components/SEO';
 import stats from '@site/src/data/archive-stats.json';
-import { COLLECTION_FORMS, RESOURCE_FORMS, count, formatBytes } from '@site/src/utils/format';
+import { COLLECTION_FORMS, SITE_FORMS, count, formatBytes } from '@site/src/utils/format';
 import { sourcesPeriod } from '@site/src/utils/archiveStats';
 
 const pageDescription =
   'Национальный цифровой архив России: сохраняем сайты, Telegram-каналы, соцсети и открытые данные, которым грозит исчезновение, и делаем архивы открытыми. Поиск по архиву, запрос на архивацию, база знаний по веб-архивации.';
 
 function HomepageHeader() {
-  const { totals } = stats;
+  const { catalog, totals } = stats;
   return (
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
@@ -45,8 +45,8 @@ function HomepageHeader() {
         </div>
         <p className={styles.heroStats}>
           <Link to="#stats">
-            {formatBytes(totals.bytes)} • {count(totals.resources, RESOURCE_FORMS)} •{' '}
-            {count(totals.collections, COLLECTION_FORMS)}
+            {formatBytes(totals.bytes)} • {count(totals.sites, SITE_FORMS)} •{' '}
+            {count(catalog.collections, COLLECTION_FORMS)}
           </Link>{' '}
           — по последним известным спискам файлов хранилища ({sourcesPeriod()}), часть файлов не учтена
         </p>

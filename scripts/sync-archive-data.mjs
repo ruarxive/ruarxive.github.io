@@ -70,8 +70,8 @@ async function main() {
   const { totals } = summary;
   console.log(
     `ruarxive-db export of ${summary.generatedAt} (${args.remote ? `GitHub, ${args.ref}` : args.db}): ` +
-      `${(totals.bytes / 1e12).toFixed(2)} TB, ${totals.files} files, ${totals.resources} resources, ` +
-      `${totals.collections} collections`,
+      `${(totals.bytes / 1e12).toFixed(2)} TB, ${totals.files} files, ${totals.sites} sites, ` +
+      `${summary.catalog.collections} collections`,
   );
 }
 

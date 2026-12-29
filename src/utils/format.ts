@@ -25,7 +25,8 @@ export function count(n: number, forms: [string, string, string]): string {
   return `${formatNumber(n)} ${plural(n, forms)}`;
 }
 
-export const RESOURCE_FORMS: [string, string, string] = ['ресурс', 'ресурса', 'ресурсов'];
+/** Named as on db.ruarxive.org: «Сайтов и наборов» */
+export const SITE_FORMS: [string, string, string] = ['сайт или набор', 'сайта или набора', 'сайтов и наборов'];
 export const FILE_FORMS: [string, string, string] = ['файл', 'файла', 'файлов'];
 export const COLLECTION_FORMS: [string, string, string] = ['коллекция', 'коллекции', 'коллекций'];
 export const FOLDER_FORMS: [string, string, string] = ['папка', 'папки', 'папок'];

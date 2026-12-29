@@ -2,7 +2,7 @@ import React from 'react';
 import Link from '@docusaurus/Link';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import stats from '@site/src/data/archive-stats.json';
-import { FILE_FORMS, RESOURCE_FORMS, count } from '@site/src/utils/format';
+import { FILE_FORMS, SITE_FORMS, count } from '@site/src/utils/format';
 import { DB_URL } from '@site/src/utils/archiveStats';
 import styles from './styles.module.css';
 
@@ -14,7 +14,7 @@ export default function HomepageSearch(): JSX.Element {
       <div className="container">
         <h2 className={styles.title}>Есть ли сайт в архиве?</h2>
         <p className={styles.subtitle}>
-          Поиск откроется в <a href={DB_URL}>базе архивов</a>: {count(stats.totals.resources, RESOURCE_FORMS)},{' '}
+          Поиск откроется в <a href={DB_URL}>базе архивов</a>: {count(stats.totals.sites, SITE_FORMS)},{' '}
           {count(stats.totals.files, FILE_FORMS)}, ссылки на скачивание и инструкции.
         </p>
         <form className={styles.form} role="search" action={`${DB_URL}/`} method="get">

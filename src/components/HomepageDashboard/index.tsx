@@ -8,7 +8,7 @@ import {
   FILE_FORMS,
   FOLDER_FORMS,
   RECORD_FORMS,
-  RESOURCE_FORMS,
+  SITE_FORMS,
   count,
   formatBytes,
   formatDate,
@@ -120,8 +120,7 @@ function Sources() {
         {catalog && (
           <li>
             Каталог <a href={catalog.url}>ruarxive-db</a> описывает {count(catalog.collections, COLLECTION_FORMS)} и{' '}
-            {count(catalog.records, RECORD_FORMS)}; {formatNumber(catalog.uncatalogued)} из{' '}
-            {formatNumber(stats.totals.collections)} коллекций хранилища в нём пока не описаны.
+            {count(catalog.records, RECORD_FORMS)}. Папок хранилища без описания — {formatNumber(catalog.uncatalogued)}.
           </li>
         )}
         {skipped > 0 && <li>{formatNumber(skipped)} повреждённых строк в списках не учтены.</li>}
@@ -169,7 +168,7 @@ export default function HomepageDashboard(): JSX.Element {
   const brokenLinks = useBrokenLinks();
   brokenLinks.collectAnchor('stats');
   brokenLinks.collectAnchor('stats-sources');
-  const { totals } = stats;
+  const { catalog, totals } = stats;
   return (
     <section id="stats" className={styles.dashboard}>
       <div className="container">
@@ -181,8 +180,8 @@ export default function HomepageDashboard(): JSX.Element {
         <div className={clsx('row', styles.kpis)}>
           <Kpi value={formatBytes(totals.bytes)} label="объём архивов" />
           <Kpi value={formatNumber(totals.files)} label={plural(totals.files, FILE_FORMS)} />
-          <Kpi value={formatNumber(totals.resources)} label={plural(totals.resources, RESOURCE_FORMS)} />
-          <Kpi value={formatNumber(totals.collections)} label={plural(totals.collections, COLLECTION_FORMS)} />
+          <Kpi value={formatNumber(totals.sites)} label={plural(totals.sites, SITE_FORMS)} />
+          <Kpi value={formatNumber(catalog.collections)} label={plural(catalog.collections, COLLECTION_FORMS)} />
         </div>
         <div className="row">
           <div className="col col--6">
