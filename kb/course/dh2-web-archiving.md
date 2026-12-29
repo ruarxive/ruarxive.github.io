@@ -24,9 +24,7 @@ description: "Лекция курса по цифровой архивации: 
   type="application/pdf"
   style={{border: '1px solid #ccc', borderRadius: '4px'}}
   title="Презентация: DH.2. Веб-архивация"
->
-  <p>Ваш браузер не поддерживает отображение PDF. <a href="/files/course/DH.2.%C2%A0%20%D0%92%D0%B5%D0%B1-%D0%B0%D1%80%D1%85%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D1%8F.pdf">Скачайте презентацию</a> для просмотра.</p>
-</iframe>
+/>
 
 ## Веб-архивация сейчас
 
