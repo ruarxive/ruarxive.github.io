@@ -93,13 +93,6 @@ const config = {
     [require.resolve('./plugins/homepage-news.js'), { limit: 4 }],
   ],
 
-  scripts: [
-    'https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js',
-    'https://widget.cloudpayments.ru/bundles/cloudpayments.js',
-    'https://checkout.cloudpayments.ru/checkout.js',
-    '/js/payment.js',
-  ],
-
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
