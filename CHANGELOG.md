@@ -5,6 +5,12 @@
 Формат основан на [Keep a Changelog](https://keepachangelog.com/ru/1.0.0/),
 и этот проект придерживается [Semantic Versioning](https://semver.org/lang/ru/).
 
+## [Unreleased] — 2026-12-29: шрифты загружаются с самого сайта
+
+### Изменено
+
+- **IBM Plex Sans и Montserrat** загружаются с ruarxive.org, а не с `fonts.googleapis.com`: показ страниц больше не ждёт ответа Google. Файлы шрифтов берутся из пакетов `@fontsource`, список — в `src/css/fonts.css`.
+
 ## [Unreleased] — 2026-12-29: платёжные скрипты не задерживают страницы
 
 ### Изменено
