@@ -39,6 +39,18 @@
   :root {
     --ifm-spacing-horizontal: 1rem;
   }
+
+  /* The search button is positioned over the navbar, so leave room for it */
+  .navbar__inner .navbar__brand {
+    margin-right: 3.25rem;
+  }
+
+  .navbar__title {
+    font-size: min(0.875rem, 4vw);
+    line-height: 1.2;
+    white-space: normal;
+    text-wrap: balance;
+  }
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */

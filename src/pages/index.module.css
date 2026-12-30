@@ -53,6 +53,9 @@
 
   .buttons a {
     width: 100%;
+    padding-inline: 1rem;
+    white-space: normal;
+    text-wrap: balance;
   }
 
   .heroStats {
