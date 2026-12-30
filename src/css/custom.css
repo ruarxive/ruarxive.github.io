@@ -34,6 +34,13 @@
   --ifm-hero-text-color:  var(--ifm-color-primary-darkest);
 }
 
+/* On phones the wide gutters take up to 40% of the screen */
+@media screen and (max-width: 576px) {
+  :root {
+    --ifm-spacing-horizontal: 1rem;
+  }
+}
+
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
   --ifm-color-primary: #4aa8ff;
